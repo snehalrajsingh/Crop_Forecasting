@@ -1,0 +1,245 @@
+{
+  "selection_policy": "arima_guarded_market_selection",
+  "selection_source": "C:\\Users\\Admin\\Desktop\\ml_pipeline_latest\\ml_pipeline\\data\\results\\arima_guarded_market_selection.csv",
+  "selection_basis": "validation only; test metrics are not used for selection",
+  "target_mode": "level",
+  "models": {
+    "angul": {
+      "selected_model": "ARIMA",
+      "artifact": "arima_angul.joblib",
+      "trained_through": "2026-05-31",
+      "model_type": "ARIMA",
+      "feature_set": null,
+      "trained_rows": null,
+      "arima_order": [
+        3,
+        1,
+        1
+      ],
+      "meta_coefficients": null
+    },
+    "bahadajholla": {
+      "selected_model": "ARIMA",
+      "artifact": "arima_bahadajholla.joblib",
+      "trained_through": "2026-05-26",
+      "model_type": "ARIMA",
+      "feature_set": null,
+      "trained_rows": null,
+      "arima_order": [
+        3,
+        1,
+        1
+      ],
+      "meta_coefficients": null
+    },
+    "balugaon": {
+      "selected_model": "ARIMA",
+      "artifact": "arima_balugaon.joblib",
+      "trained_through": "2026-05-31",
+      "model_type": "ARIMA",
+      "feature_set": null,
+      "trained_rows": null,
+      "arima_order": [
+        3,
+        1,
+        2
+      ],
+      "meta_coefficients": null
+    },
+    "banki": {
+      "selected_model": "ARIMA",
+      "artifact": "arima_banki.joblib",
+      "trained_through": "2026-05-30",
+      "model_type": "ARIMA",
+      "feature_set": null,
+      "trained_rows": null,
+      "arima_order": [
+        3,
+        1,
+        0
+      ],
+      "meta_coefficients": null
+    },
+    "bargarh": {
+      "selected_model": "ARIMA",
+      "artifact": "arima_bargarh.joblib",
+      "trained_through": "2026-05-31",
+      "model_type": "ARIMA",
+      "feature_set": null,
+      "trained_rows": null,
+      "arima_order": [
+        0,
+        1,
+        1
+      ],
+      "meta_coefficients": null
+    },
+    "bargarh(barapalli)": {
+      "selected_model": "ARIMA",
+      "artifact": "arima_bargarh(barapalli).joblib",
+      "trained_through": "2026-05-31",
+      "model_type": "ARIMA",
+      "feature_set": null,
+      "trained_rows": null,
+      "arima_order": [
+        0,
+        1,
+        1
+      ],
+      "meta_coefficients": null
+    },
+    "betnoti": {
+      "selected_model": "ARIMA",
+      "artifact": "arima_betnoti.joblib",
+      "trained_through": "2026-05-30",
+      "model_type": "ARIMA",
+      "feature_set": null,
+      "trained_rows": null,
+      "arima_order": [
+        2,
+        1,
+        1
+      ],
+      "meta_coefficients": null
+    },
+    "boudh": {
+      "selected_model": "ARIMA",
+      "artifact": "arima_boudh.joblib",
+      "trained_through": "2026-05-31",
+      "model_type": "ARIMA",
+      "feature_set": null,
+      "trained_rows": null,
+      "arima_order": [
+        3,
+        1,
+        1
+      ],
+      "meta_coefficients": null
+    },
+    "champua": {
+      "selected_model": "Stack[A_lags_only]",
+      "artifact": "stack_champua.joblib",
+      "trained_through": "2026-05-31",
+      "model_type": "StackedGRNNRF_ARIMA_Naive",
+      "feature_set": "A_lags_only",
+      "trained_rows": 50,
+      "arima_order": [
+        0,
+        1,
+        0
+      ],
+      "meta_coefficients": {
+        "GRNN": 0.0,
+        "RF": 0.0,
+        "ARIMA": 0.0401197859125547,
+        "Naive": 0.9598802140874453,
+        "intercept": 0.0
+      }
+    },
+    "dhenkanal": {
+      "selected_model": "Stack[D_calendar_neighbours]",
+      "artifact": "stack_dhenkanal.joblib",
+      "trained_through": "2026-05-31",
+      "model_type": "StackedGRNNRF_ARIMA_Naive",
+      "feature_set": "D_calendar_neighbours",
+      "trained_rows": 147,
+      "arima_order": [
+        1,
+        1,
+        2
+      ],
+      "meta_coefficients": {
+        "GRNN": 0.7390796779698597,
+        "RF": 0.0,
+        "ARIMA": 0.10935578297171145,
+        "Naive": 0.1515645390584289,
+        "intercept": 0.0
+      }
+    },
+    "hinjilicut": {
+      "selected_model": "ARIMA",
+      "artifact": "arima_hinjilicut.joblib",
+      "trained_through": "2026-05-28",
+      "model_type": "ARIMA",
+      "feature_set": null,
+      "trained_rows": null,
+      "arima_order": [
+        3,
+        1,
+        1
+      ],
+      "meta_coefficients": null
+    },
+    "jaleswar": {
+      "selected_model": "ARIMA",
+      "artifact": "arima_jaleswar.joblib",
+      "trained_through": "2026-05-16",
+      "model_type": "ARIMA",
+      "feature_set": null,
+      "trained_rows": null,
+      "arima_order": [
+        1,
+        1,
+        2
+      ],
+      "meta_coefficients": null
+    },
+    "khariar": {
+      "selected_model": "ARIMA",
+      "artifact": "arima_khariar.joblib",
+      "trained_through": "2026-05-31",
+      "model_type": "ARIMA",
+      "feature_set": null,
+      "trained_rows": null,
+      "arima_order": [
+        1,
+        1,
+        2
+      ],
+      "meta_coefficients": null
+    },
+    "khunthabandha": {
+      "selected_model": "ARIMA",
+      "artifact": "arima_khunthabandha.joblib",
+      "trained_through": "2026-05-31",
+      "model_type": "ARIMA",
+      "feature_set": null,
+      "trained_rows": null,
+      "arima_order": [
+        2,
+        1,
+        2
+      ],
+      "meta_coefficients": null
+    },
+    "nimapara": {
+      "selected_model": "ARIMA",
+      "artifact": "arima_nimapara.joblib",
+      "trained_through": "2026-05-30",
+      "model_type": "ARIMA",
+      "feature_set": null,
+      "trained_rows": null,
+      "arima_order": [
+        0,
+        1,
+        2
+      ],
+      "meta_coefficients": null
+    },
+    "sarankul": {
+      "selected_model": "ARIMA",
+      "artifact": "arima_sarankul.joblib",
+      "trained_through": "2026-05-30",
+      "model_type": "ARIMA",
+      "feature_set": null,
+      "trained_rows": null,
+      "arima_order": [
+        3,
+        1,
+        2
+      ],
+      "meta_coefficients": null
+    }
+  },
+  "unavailable_markets": []
+}

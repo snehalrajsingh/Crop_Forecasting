@@ -1,0 +1,14 @@
+{
+  "rows_raw": 33609,
+  "rows_invalid_date_dropped": 0,
+  "rows_outside_study_window_dropped": 0,
+  "rainfall_out_of_range_set_nan": 0,
+  "temp_max_c_out_of_range_set_nan": 0,
+  "temp_min_c_out_of_range_set_nan": 0,
+  "rows_tmax_less_than_tmin_both_set_nan": 0,
+  "rows_in_duplicate_station_date_groups": 0,
+  "stations_in_raw": 17,
+  "stations_dropped": 0,
+  "rows_clean": 33609,
+  "imputation_policy": "past-only forward fill up to 7 days; leading gaps and longer gaps remain missing"
+}

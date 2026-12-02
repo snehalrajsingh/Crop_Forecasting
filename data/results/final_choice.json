@@ -1,0 +1,105 @@
+{
+  "status": "completed",
+  "selection_status": "completed",
+  "final_feature_set": "D_calendar_neighbours",
+  "selection_method": "lowest_mean_market_normalised_stack_rmse",
+  "mean_market_normalised_stack_rmse_by_feature_set": {
+    "D_calendar_neighbours": 0.8880298501777412,
+    "B_calendar": 0.8912762505335562,
+    "E_full": 0.8937758273449439,
+    "C_calendar_weather": 0.8947976434561392,
+    "A_lags_only": 0.9005877489069845
+  },
+  "common_stacking_markets": [
+    "angul",
+    "bahadajholla",
+    "balugaon",
+    "banki",
+    "bargarh",
+    "bargarh(barapalli)",
+    "betnoti",
+    "boudh",
+    "champua",
+    "dhenkanal",
+    "hinjilicut",
+    "jaleswar",
+    "khariar",
+    "khunthabandha",
+    "nimapara",
+    "sarankul"
+  ],
+  "common_stacking_market_count": 16,
+  "required_common_markets": 13,
+  "minimum_coverage_fraction": 0.8,
+  "feature_set_coverage": {
+    "A_lags_only": {
+      "stack_completed_markets": 16,
+      "markets_in_this_run": 16,
+      "coverage_fraction": 1.0
+    },
+    "B_calendar": {
+      "stack_completed_markets": 16,
+      "markets_in_this_run": 16,
+      "coverage_fraction": 1.0
+    },
+    "C_calendar_weather": {
+      "stack_completed_markets": 16,
+      "markets_in_this_run": 16,
+      "coverage_fraction": 1.0
+    },
+    "D_calendar_neighbours": {
+      "stack_completed_markets": 16,
+      "markets_in_this_run": 16,
+      "coverage_fraction": 1.0
+    },
+    "E_full": {
+      "stack_completed_markets": 16,
+      "markets_in_this_run": 16,
+      "coverage_fraction": 1.0
+    }
+  },
+  "markets_in_registry": [
+    "angul",
+    "bahadajholla",
+    "balugaon",
+    "banki",
+    "bargarh",
+    "bargarh(barapalli)",
+    "betnoti",
+    "boudh",
+    "champua",
+    "dhenkanal",
+    "hinjilicut",
+    "jaleswar",
+    "khariar",
+    "khunthabandha",
+    "nimapara",
+    "sarankul"
+  ],
+  "markets_in_this_run": [
+    "angul",
+    "bahadajholla",
+    "balugaon",
+    "banki",
+    "bargarh",
+    "bargarh(barapalli)",
+    "betnoti",
+    "boudh",
+    "champua",
+    "dhenkanal",
+    "hinjilicut",
+    "jaleswar",
+    "khariar",
+    "khunthabandha",
+    "nimapara",
+    "sarankul"
+  ],
+  "is_partial_market_run": false,
+  "target_mode": "level",
+  "arima_run": true,
+  "arima_import_error": null,
+  "ensemble_method": "chronological_oos_convex_grnn_rf_arima_persistence_stacking",
+  "meta_learner": "nonnegative_least_squares_simplex_no_intercept",
+  "minimum_base_training_rows": 10,
+  "minimum_stack_training_rows": 13
+}

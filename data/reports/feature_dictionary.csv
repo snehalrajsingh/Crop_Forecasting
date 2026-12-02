@@ -1,0 +1,20 @@
+feature,group,description
+price_lag0,price,Own modal price 0 day(s) before day t (lag 0)
+price_lag1,price,Own modal price 1 day(s) before day t (lag 1)
+price_lag2,price,Own modal price 2 day(s) before day t (lag 2)
+price_lag3,price,Own modal price 3 day(s) before day t (lag 3)
+price_lag4,price,Own modal price 4 day(s) before day t (lag 4)
+month_sin,calendar,Cyclic (sin/cos) encoding of month / day-of-week / day-of-year of the TARGET day
+month_cos,calendar,Cyclic (sin/cos) encoding of month / day-of-week / day-of-year of the TARGET day
+dow_sin,calendar,Cyclic (sin/cos) encoding of month / day-of-week / day-of-year of the TARGET day
+dow_cos,calendar,Cyclic (sin/cos) encoding of month / day-of-week / day-of-year of the TARGET day
+doy_sin,calendar,Cyclic (sin/cos) encoding of month / day-of-week / day-of-year of the TARGET day
+doy_cos,calendar,Cyclic (sin/cos) encoding of month / day-of-week / day-of-year of the TARGET day
+rain_lag0,weather,Rainfall (mm) 0 day(s) before day t (lag 0 = day t itself)
+temp_lag0,weather,Mean temperature (C) 0 day(s) before day t (lag 0 = day t itself)
+rain_lag1,weather,Rainfall (mm) 1 day(s) before day t (lag 0 = day t itself)
+temp_lag1,weather,Mean temperature (C) 1 day(s) before day t (lag 0 = day t itself)
+rain_lag2,weather,Rainfall (mm) 2 day(s) before day t (lag 0 = day t itself)
+temp_lag2,weather,Mean temperature (C) 2 day(s) before day t (lag 0 = day t itself)
+nb0_price_lag1,neighbours,"Price of the rank-0 nearest market, lag 1 day(s)"
+nb1_price_lag1,neighbours,"Price of the rank-1 nearest market, lag 1 day(s)"

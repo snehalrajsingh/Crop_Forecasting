@@ -1,0 +1,12 @@
+{
+  "price_rows": 31632,
+  "price_markets": 16,
+  "markets_without_geo_row": [],
+  "markets_without_any_weather_observations": [],
+  "markets_dropped_for_missing_weather_or_geo": [],
+  "master_rows": 31632,
+  "master_markets": 16,
+  "date_min": "2021-01-01",
+  "date_max": "2026-05-31",
+  "rows_lost_vs_price": 0
+}

@@ -1,0 +1,7 @@
+numpy
+pandas
+scikit-learn
+scipy
+joblib
+matplotlib
+statsmodels   # needed only for the ARIMA baseline; pipeline skips ARIMA with a warning if absent

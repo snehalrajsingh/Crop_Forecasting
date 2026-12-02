@@ -1,0 +1,17 @@
+market,selected_candidate,selected_feature_set,selected_test_model,validation_RMSE,n_validation,confidence
+angul,Stack,D_calendar_neighbours,Stack[D_calendar_neighbours],479.4123487717555,106,adequate_validation_sample
+bahadajholla,Stack,B_calendar,Stack[B_calendar],630.0947834044296,236,adequate_validation_sample
+balugaon,RF,E_full,RF[E_full],396.0521035798194,260,adequate_validation_sample
+banki,GRNN,E_full,GRNN[E_full],225.58990842681243,22,adequate_validation_sample
+bargarh,ARIMA,,ARIMA,470.81635196631515,231,adequate_validation_sample
+bargarh(barapalli),Stack,E_full,Stack[E_full],418.74685889754227,252,adequate_validation_sample
+betnoti,Stack,A_lags_only,Stack[A_lags_only],203.19104610741533,7,low_validation_sample
+boudh,Stack,B_calendar,Stack[B_calendar],537.2558156645202,58,adequate_validation_sample
+champua,Naive,,Naive,0.0,6,low_validation_sample
+dhenkanal,GRNN,D_calendar_neighbours,GRNN[D_calendar_neighbours],550.3103769461459,24,adequate_validation_sample
+hinjilicut,Stack,D_calendar_neighbours,Stack[D_calendar_neighbours],617.4156242549665,294,adequate_validation_sample
+jaleswar,GRNN,D_calendar_neighbours,GRNN[D_calendar_neighbours],314.8461068114791,13,low_validation_sample
+khariar,Stack,E_full,Stack[E_full],558.4196449156001,210,adequate_validation_sample
+khunthabandha,ARIMA,,ARIMA,639.5305461363612,48,adequate_validation_sample
+nimapara,RF,A_lags_only,RF[A_lags_only],478.44514157467455,58,adequate_validation_sample
+sarankul,Stack,E_full,Stack[E_full],633.7703174419936,226,adequate_validation_sample

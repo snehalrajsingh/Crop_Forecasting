@@ -1,0 +1,16 @@
+{
+  "rows_raw": 17590,
+  "rows_invalid_date_dropped": 0,
+  "rows_outside_study_window_dropped": 0,
+  "min_price_nonpositive_set_nan": 0,
+  "max_price_nonpositive_set_nan": 2,
+  "modal_price_nonpositive_set_nan": 0,
+  "rows_modal_outside_min_max_flagged_only": 0,
+  "rows_in_duplicate_market_date_groups": 0,
+  "markets_in_raw": 16,
+  "markets_dropped_too_sparse": 0,
+  "markets_kept": 16,
+  "rows_clean": 31632,
+  "price_values_imputed": 0,
+  "note": "Target prices are never imputed. Missing prices remain NaN; causal forward-filled lag features are created later and are never used as target labels."
+}

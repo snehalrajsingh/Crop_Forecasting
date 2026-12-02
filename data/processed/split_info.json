@@ -1,0 +1,135 @@
+{
+  "last_train_date": "2025-11-14",
+  "test_start": "2025-11-15",
+  "test_end": "2026-05-31",
+  "validation_method": "market-specific latest observed pre-test target rows",
+  "validation_fraction": 0.2,
+  "minimum_validation_rows": 5,
+  "minimum_training_rows": 20,
+  "test_fraction": 0.1,
+  "total_markets": 16,
+  "markets": [
+    "angul",
+    "bahadajholla",
+    "balugaon",
+    "banki",
+    "bargarh",
+    "bargarh(barapalli)",
+    "betnoti",
+    "boudh",
+    "champua",
+    "dhenkanal",
+    "hinjilicut",
+    "jaleswar",
+    "khariar",
+    "khunthabandha",
+    "nimapara",
+    "sarankul"
+  ],
+  "labelled_rows": 11137,
+  "unlabelled_or_invalid_target_rows": 3472,
+  "rows_by_split": {
+    "train": 8166,
+    "val": 2051,
+    "test": 920
+  },
+  "market_split_details": {
+    "angul": {
+      "pretest_observations": 526,
+      "train_observations": 420,
+      "validation_observations": 106,
+      "status": "split_created"
+    },
+    "bahadajholla": {
+      "pretest_observations": 1179,
+      "train_observations": 943,
+      "validation_observations": 236,
+      "status": "split_created"
+    },
+    "balugaon": {
+      "pretest_observations": 1298,
+      "train_observations": 1038,
+      "validation_observations": 260,
+      "status": "split_created"
+    },
+    "banki": {
+      "pretest_observations": 110,
+      "train_observations": 88,
+      "validation_observations": 22,
+      "status": "split_created"
+    },
+    "bargarh": {
+      "pretest_observations": 1152,
+      "train_observations": 921,
+      "validation_observations": 231,
+      "status": "split_created"
+    },
+    "bargarh(barapalli)": {
+      "pretest_observations": 1256,
+      "train_observations": 1004,
+      "validation_observations": 252,
+      "status": "split_created"
+    },
+    "betnoti": {
+      "pretest_observations": 34,
+      "train_observations": 27,
+      "validation_observations": 7,
+      "status": "split_created"
+    },
+    "boudh": {
+      "pretest_observations": 289,
+      "train_observations": 231,
+      "validation_observations": 58,
+      "status": "split_created"
+    },
+    "champua": {
+      "pretest_observations": 28,
+      "train_observations": 22,
+      "validation_observations": 6,
+      "status": "split_created"
+    },
+    "dhenkanal": {
+      "pretest_observations": 117,
+      "train_observations": 93,
+      "validation_observations": 24,
+      "status": "split_created"
+    },
+    "hinjilicut": {
+      "pretest_observations": 1468,
+      "train_observations": 1174,
+      "validation_observations": 294,
+      "status": "split_created"
+    },
+    "jaleswar": {
+      "pretest_observations": 61,
+      "train_observations": 48,
+      "validation_observations": 13,
+      "status": "split_created"
+    },
+    "khariar": {
+      "pretest_observations": 1047,
+      "train_observations": 837,
+      "validation_observations": 210,
+      "status": "split_created"
+    },
+    "khunthabandha": {
+      "pretest_observations": 236,
+      "train_observations": 188,
+      "validation_observations": 48,
+      "status": "split_created"
+    },
+    "nimapara": {
+      "pretest_observations": 287,
+      "train_observations": 229,
+      "validation_observations": 58,
+      "status": "split_created"
+    },
+    "sarankul": {
+      "pretest_observations": 1129,
+      "train_observations": 903,
+      "validation_observations": 226,
+      "status": "split_created"
+    }
+  },
+  "test_days": 198
+}

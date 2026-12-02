@@ -1,0 +1,3 @@
+strategy,mean_gain_Rs_per_quintal,pct_days_switch,pct_days_better_than_home,pct_days_worse_than_home,transport_cost_status,interpretation_note
+ARIMA-guarded selected model,518.0122594853381,65.0232683982684,51.744143111790166,13.279125286478227,PLACEHOLDER_ASSUMPTIONS,ILLUSTRATIVE ONLY: transport costs are placeholder assumptions; gains are not validated commercial profit.
+Oracle (perfect foresight),648.1137280015206,59.77033995416348,59.77033995416348,0.0,PLACEHOLDER_ASSUMPTIONS,ILLUSTRATIVE ONLY: transport costs are placeholder assumptions; gains are not validated commercial profit.

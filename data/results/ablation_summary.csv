@@ -1,0 +1,10 @@
+comparison,new,base,n_markets,mean_pct_rmse_change,markets_improved,markets_significantly_better_p<0.05
+Calendar features (B vs A),GRNN[B_calendar],GRNN[A_lags_only],16,35.697322960294244,0,0
+Calendar features (B vs A),RF[B_calendar],RF[A_lags_only],16,47.512506701200294,5,2
+Weather (C vs B),GRNN[C_calendar_weather],GRNN[B_calendar],16,30.57055328667831,1,0
+Weather (C vs B),RF[C_calendar_weather],RF[B_calendar],16,7.758176596355092,5,0
+GRNN vs RF (lags only),GRNN[A_lags_only],RF[A_lags_only],16,19.733521136112504,9,4
+GRNN vs Naive (lags only),GRNN[A_lags_only],Naive,16,58.632154564085006,7,2
+RF vs Naive (lags only),RF[A_lags_only],Naive,16,36.403154139336095,7,2
+GRNN vs ARIMA (lags only),GRNN[A_lags_only],ARIMA,16,75.74135653697333,1,1
+ARIMA vs Naive,ARIMA,Naive,16,-10.904210491967866,13,7

@@ -1,0 +1,8 @@
+market,district,state,latitude,longitude,weather_station
+M0,District_M0,Odisha,20.2699,85.7004,S0
+M1,District_M1,Odisha,19.0616,84.0197,S1
+M2,District_M2,Odisha,20.0283,85.6829,S2
+M3,District_M3,Odisha,19.1064,86.2129,S3
+M4,District_M4,Odisha,19.6391,84.0421,S4
+M5,District_M5,Odisha,21.0169,86.36,S4
+SPARSE,District_SPARSE,Odisha,20.273,85.1952,S6

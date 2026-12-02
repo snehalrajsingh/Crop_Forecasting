@@ -1,0 +1,19 @@
+{
+  "rows_raw": 17,
+  "duplicate_markets_dropped": 0,
+  "markets_invalid_coordinates_dropped": [],
+  "WARNING_markets_outside_study_bbox": [],
+  "markets_without_price_data": [
+    "athagarh"
+  ],
+  "price_markets_missing_from_market_table": [],
+  "markets_kept": 16,
+  "pairs": 240,
+  "distance_source_counts": {
+    "haversine_x_circuity": 240
+  },
+  "ASSUMPTIONS": {
+    "road_circuity": 1.3,
+    "cost_per_km_per_quintal_PLACEHOLDER": 0.5
+  }
+}

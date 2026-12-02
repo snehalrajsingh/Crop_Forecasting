@@ -1,0 +1,6972 @@
+{
+  "status": "success",
+  "message": "States data fetched successfully.",
+  "pagination": {
+    "total_states": 36,
+    "total_pages": 4,
+    "current_page": 1,
+    "next_page": "https://api.agmarknet.gov.in/v1/location/state?page=2",
+    "previous_page": null,
+    "items_per_page": 10
+  },
+  "states": [
+    {
+      "id": 1,
+      "state_lg_code": 35,
+      "state_name": "Andaman and Nicobar",
+      "country": "India",
+      "status": 1,
+      "districts": [
+        {
+          "id": 2,
+          "district_code": 3,
+          "district_name": "North and Middle Andaman ",
+          "remarks": null,
+          "district_lg_code": 632,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "North and Middle Andaman "
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "उत्तर और मध्य अंडमान"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "उत्तर आणि मध्य अंदमान"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "উত্তৰ আৰু মধ্য অন্দমান"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഉത്തര, മധ്യ ആൻഡമാൻ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ઉત્તર અને મધ્ય આંદામાન"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "வட மற்றும் நடுத்தர அந்தமான்"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "district_code": 2,
+          "district_name": "Nicobar",
+          "remarks": null,
+          "district_lg_code": 603,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Nicobar"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "निकोबार"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "निकोबार"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "নিকোবৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "നിക്കോബാർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "નિકોબાર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "நிகோபார்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "কার নিকোবার"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಕಾರ್ ನಿಕೋಬಾರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕਾਰ ਨਿਕੋਬਰ"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "district_code": 1,
+          "district_name": "South Andaman",
+          "remarks": null,
+          "district_lg_code": 602,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "South Andaman"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "दक्षिण अंडमान"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "दक्षिण अंदमान"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "দক্ষিণ অন্দমান"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ദക്ഷിണ ആൻഡമാൻ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "દક્ષિણ આંદમાન"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "தெற்கு அந்தமான்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "পোর্টব্লেযর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ರ್ಪೋಟ್ ಬ್ಲೇರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਪੋਰਟ ਬਲੇਰ"
+            }
+          ]
+        }
+      ],
+      "state_code": "AN",
+      "zone_id": 5,
+      "state_code_etaal": 35,
+      "langimpl": null,
+      "email_state": null,
+      "samb_email": null,
+      "nic_statecor_email": null,
+      "samb1_email": null,
+      "email_sio": "",
+      "email_dmi": "marknet@ap.nic.in",
+      "phone_sio": "03192-32733, 03192-33486",
+      "languages": [
+        {
+          "language": 1,
+          "multi_lingual_sname": "Andaman and Nicobar"
+        },
+        {
+          "language": 2,
+          "multi_lingual_sname": "अंडमान और निकोबार"
+        },
+        {
+          "language": 3,
+          "multi_lingual_sname": "अंदमान आणि निकोबार"
+        },
+        {
+          "language": 4,
+          "multi_lingual_sname": "আন্দামান আৰু নিকোবৰ"
+        },
+        {
+          "language": 5,
+          "multi_lingual_sname": "ആൻഡമാൻ, നിക്കോബാർ"
+        },
+        {
+          "language": 6,
+          "multi_lingual_sname": "આંદામાન અને નિકોબાર"
+        },
+        {
+          "language": 7,
+          "multi_lingual_sname": "அந்தமான் மற்றும் நிகோபார்"
+        },
+        {
+          "language": 8,
+          "multi_lingual_sname": "অণ্ডমান ব নিকোবার"
+        },
+        {
+          "language": 9,
+          "multi_lingual_sname": "ಅಂಡಮಾನ್ ಮತ್ತು ನಿಕೋಬಾರ್"
+        },
+        {
+          "language": 10,
+          "multi_lingual_sname": "ਅੰਡੇਮਾਨ ਅਤੇ ਨਿਕੋਬਾਰ"
+        },
+        {
+          "language": 13,
+          "multi_lingual_sname": "অন্দামান এন নিকোবর"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "state_lg_code": 28,
+      "state_name": "Andhra Pradesh",
+      "country": "India",
+      "status": 1,
+      "districts": [
+        {
+          "id": 720,
+          "district_code": 2021,
+          "district_name": "Dr.B.R.A.Konaseema",
+          "remarks": null,
+          "district_lg_code": 747,
+          "languages": []
+        },
+        {
+          "id": 724,
+          "district_code": 2025,
+          "district_name": "Eluru",
+          "remarks": null,
+          "district_lg_code": 748,
+          "languages": []
+        },
+        {
+          "id": 721,
+          "district_code": 2022,
+          "district_name": "Kakinada",
+          "remarks": null,
+          "district_lg_code": 746,
+          "languages": []
+        },
+        {
+          "id": 723,
+          "district_code": 2024,
+          "district_name": "Markapuram",
+          "remarks": null,
+          "district_lg_code": 790,
+          "languages": []
+        },
+        {
+          "id": 722,
+          "district_code": 2023,
+          "district_name": "NTR",
+          "remarks": null,
+          "district_lg_code": 749,
+          "languages": []
+        },
+        {
+          "id": 715,
+          "district_code": 2016,
+          "district_name": "Nandyal",
+          "remarks": null,
+          "district_lg_code": 755,
+          "languages": []
+        },
+        {
+          "id": 712,
+          "district_code": 2013,
+          "district_name": "Palnadu",
+          "remarks": null,
+          "district_lg_code": 751,
+          "languages": []
+        },
+        {
+          "id": 725,
+          "district_code": 2026,
+          "district_name": "Parvathipuram Manyam",
+          "remarks": null,
+          "district_lg_code": 743,
+          "languages": []
+        },
+        {
+          "id": 719,
+          "district_code": 2020,
+          "district_name": "Polavaram",
+          "remarks": null,
+          "district_lg_code": 791,
+          "languages": []
+        },
+        {
+          "id": 713,
+          "district_code": 2014,
+          "district_name": "Sri Sathya Sai",
+          "remarks": null,
+          "district_lg_code": 754,
+          "languages": []
+        },
+        {
+          "id": 4,
+          "district_code": 12,
+          "district_name": "Ananthapuramu",
+          "remarks": null,
+          "district_lg_code": 502,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Anantapur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "अनंतपुर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "अनंतपूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "অনন্তপুৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "അനന്തപൂർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "અનંતપુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "அனந்தபூர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "অনন্তপুর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಅನಂತಪುರ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਅਨੰਤਪੁਰ"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "district_code": 18,
+          "district_name": "SPSR Nellore",
+          "remarks": null,
+          "district_lg_code": 515,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Nellore"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "नेल्लोर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "नेल्लोर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "নেল্লোৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "നെല്ലൂർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "નેલ્લોર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "நெல்லூர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "নৈল্লৌর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ನೆಲ್ಲೂರು"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਨੀਲੋਰ"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "district_code": 1,
+          "district_name": "YSR Kadapa",
+          "remarks": null,
+          "district_lg_code": 504,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Cuddapah"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कडप्पा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "कडप्पा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কুদ্দাপাহ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കഡപ്പ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કડપ્પા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கடப்பா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "কুডপ্পা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಕಡಪ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕੁਦਾਫਾ"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "district_code": 13,
+          "district_name": "Chittor",
+          "remarks": null,
+          "district_lg_code": 503,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Chittor"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "चित्तौर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "चित्तूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "চিত্তোৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ചിത്തോർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ચિત્તોડ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "சித்தூர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "চিত্তৌর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಚಿತ್ತೂರು"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਚੀਤੋੜ"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "district_code": 14,
+          "district_name": "East Godavari",
+          "remarks": null,
+          "district_lg_code": 505,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "East Godavari"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "पूर्वी गोदावरी"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "पूर्व गोदावरी"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "পূব গোদাবৰী"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "പൂർവ ഗോദാബരീ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "પૂર્વ ગોદાવરી"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கிழக்கு கோதாவரி"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "পূর্ব গোদাবরী"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಪೂರ್ವ ಗೋದಾವರಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਈਸਟ ਗੋਦਾਵਰੀ"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "district_code": 15,
+          "district_name": "Guntur",
+          "remarks": null,
+          "district_lg_code": 506,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Guntur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "गुंटूर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "गुंटूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "গুন্টুৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഗുണ്ടൂർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ગુંટુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "குண்டூர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "গুংটুর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಗುಂಟೂರು"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਗੁਨਤੁਰ"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "district_code": 16,
+          "district_name": "Krishna",
+          "remarks": null,
+          "district_lg_code": 510,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Krishna"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कृष्ण"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "कृष्ण"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কৃষ্ণ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കൃഷ്ണ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કૃષ્ણ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கிருஷ்ணா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "কৃষ্ণা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಕೃಷ್ಣ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕਰੀਸਨਾ"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "district_code": 17,
+          "district_name": "Kurnool",
+          "remarks": null,
+          "district_lg_code": 511,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Kurnool"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कुरनूल"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "कुरनूल"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কুৰ্ণুল"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കുർണൂൽ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કુરનૂલ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கர்னூல்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "করনূল"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಕರ್ನೂಲು"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕੁਰਨੂਲ"
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "district_code": 19,
+          "district_name": "Prakasam",
+          "remarks": null,
+          "district_lg_code": 517,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Prakasam"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "प्रकाशम"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "प्रकाशम"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "প্রকাশম"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "പ്രകാശമ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "પ્રકાશમ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பிரகாசம்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "প্রকাসম"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಪ್ರಕಾಶಂ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਪ੍ਰਾਕਸਮ"
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "district_code": 21,
+          "district_name": "Srikakulam",
+          "remarks": null,
+          "district_lg_code": 519,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Srikakulam"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "श्रीकाकुलम"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "श्रीकाकुलम"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "শ্রীকুলম"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ശ്രീകാകുലം"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "શ્રીકાકુલમ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ஸ்ரீகாகுளம்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "শ্রীকাকুলম"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಶ್ರೀಕಾಕುಲಂ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਸ੍ਰੀਕਾਕੁਲਮ"
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "district_code": 9,
+          "district_name": "Vijayanagaram",
+          "remarks": null,
+          "district_lg_code": 521,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Vijayanagaram"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "विजयनगरम"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "विजयनगरम"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "বিজয়নগৰম"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "വിജയനഗരം"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "વિજયનગરમ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "விஜயநகரம்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "বিজয়নগরম"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ವಿಜಯನಗರಂ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਵਿਜਯਾਨਾਗਰਾਮ"
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "district_code": 22,
+          "district_name": "Visakhapatnam",
+          "remarks": null,
+          "district_lg_code": 520,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Visakhapatnam"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "विशाखापत्तनम"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "विशाखापट्टणम"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "বিশাখাপত্তনম"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "വിശാഖപട്ടണം"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "વિશાખાપટ્ટનમ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "விசாகப்பட்டினம்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "বিশাখাপট্টনম"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ವಿಶಾಖಪಟ್ಟಣ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਵਿਸਾਖਾਪਟਨਮ"
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "district_code": 23,
+          "district_name": "West Godavari",
+          "remarks": null,
+          "district_lg_code": 523,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "West Godavari"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "पश्चिम गोदावरी"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "पश्चिम गोदावरी"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "পশ্চিম গোদাবৰী"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "പശ്ചിമ ഗോദാബരീ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "પશ્ચિમ ગોદાવરી"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பஷ்சிம கோதாவரி"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "পশ্চিম গোদাবরী"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಪಶ್ಚಿಮ ಗೋದಾವರಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਵੈਸਟ ਗੋਦਾਵਰੀ"
+            }
+          ]
+        },
+        {
+          "id": 711,
+          "district_code": 2012,
+          "district_name": "Tirupathi",
+          "remarks": null,
+          "district_lg_code": 752,
+          "languages": []
+        },
+        {
+          "id": 710,
+          "district_code": 2011,
+          "district_name": "Alluri Sitharama Raju",
+          "remarks": null,
+          "district_lg_code": 745,
+          "languages": []
+        },
+        {
+          "id": 714,
+          "district_code": 2015,
+          "district_name": "Anakapally",
+          "remarks": null,
+          "district_lg_code": 744,
+          "languages": []
+        },
+        {
+          "id": 709,
+          "district_code": 2010,
+          "district_name": "Annamayya",
+          "remarks": null,
+          "district_lg_code": 753,
+          "languages": []
+        },
+        {
+          "id": 716,
+          "district_code": 2017,
+          "district_name": "Bapatla",
+          "remarks": null,
+          "district_lg_code": 750,
+          "languages": []
+        }
+      ],
+      "state_code": "AP",
+      "zone_id": 5,
+      "state_code_etaal": 28,
+      "langimpl": "Y",
+      "email_state": "Dio-ap@lsmgr.nic.in",
+      "samb_email": "dmihy@ap.nic.in",
+      "nic_statecor_email": "sekhar@ap.nic.in",
+      "samb1_email": null,
+      "email_sio": "sio@ap.nic.in",
+      "email_dmi": "marknet@ap.nic.in",
+      "phone_sio": null,
+      "languages": [
+        {
+          "language": 1,
+          "multi_lingual_sname": "Andhra Pradesh"
+        },
+        {
+          "language": 2,
+          "multi_lingual_sname": "आंध्र प्रदेश"
+        },
+        {
+          "language": 3,
+          "multi_lingual_sname": "आंध्र प्रदेश"
+        },
+        {
+          "language": 4,
+          "multi_lingual_sname": "অন্ধ্ৰপ্ৰদেশ"
+        },
+        {
+          "language": 5,
+          "multi_lingual_sname": "ആന്ധ്രാപ്രദേശ്"
+        },
+        {
+          "language": 6,
+          "multi_lingual_sname": "આંધ્ર પ્રદેશ"
+        },
+        {
+          "language": 7,
+          "multi_lingual_sname": "ஆந்திரப் பிரதேஷ்"
+        },
+        {
+          "language": 8,
+          "multi_lingual_sname": "আন্ধ্র প্রদেশ"
+        },
+        {
+          "language": 9,
+          "multi_lingual_sname": "ಆಂಧ್ರ ಪ್ರದೇಶ"
+        },
+        {
+          "language": 10,
+          "multi_lingual_sname": "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼"
+        },
+        {
+          "language": 13,
+          "multi_lingual_sname": "অন্ধা প্রাদেশ"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "state_lg_code": 12,
+      "state_name": "Arunachal Pradesh",
+      "country": "India",
+      "status": 1,
+      "districts": [
+        {
+          "id": 17,
+          "district_code": 2,
+          "district_name": "Changlang",
+          "remarks": null,
+          "district_lg_code": 229,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Changlang"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "चांगलांग"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "चांगलांग"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "চাংলাং"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ചാങ്ലാങ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ચાંગલાંગ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "சாங்லாங்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "চাংগলাংগ"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಚಾಂಗ್ ಲಾಂಗ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਚੰਗਲਾਂਗ"
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "district_code": 4,
+          "district_name": "East Kameng",
+          "remarks": null,
+          "district_lg_code": 231,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "East Kameng"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "पूर्वी कामेंग"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "पूर्व कामेंग"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "ইষ্ট কামেং"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഈസ്റ്റ് കമേംഗ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "પૂર્વ કામેંગ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கிழக்கு காமேங்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "পূর্ব কামেং"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಪೂರ್ವ ಕಾಮೆಂಗ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਈਸਟ ਕੈਮੰਗ"
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "district_code": 5,
+          "district_name": "East Siang",
+          "remarks": null,
+          "district_lg_code": 232,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "East Siang"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "पूर्वी सियांग"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "पूर्व सियांग"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "ইষ্ট ছিযাং"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഈസ്റ്റ് സിയാങ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "પૂર્વ સિયાંગ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கிழக்கு ஸியாங்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "পূর্ব চিয়াং"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಪೂರ್ವ ಸಿಯಾಂಗ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਈਸਟ ਸਿਆਂਗ"
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "district_code": 15,
+          "district_name": "Kurung Kummey",
+          "remarks": null,
+          "district_lg_code": 233,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Kurung Kummey"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कुरुंग कुम्मे"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "कुरुंग कुम्मे"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কুৰুং কুমি"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കുരുങ് കുമ്മേ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કુરુંગ કુમ્મે"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "குருங் கும்மே"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "কুরুংগ কম্মে"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಖುರುಂಘ್ ಕುಮ್ಮೆ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕਾਰੁਗ ਕੁਮੀ"
+            }
+          ]
+        },
+        {
+          "id": 21,
+          "district_code": 7,
+          "district_name": "Lohit",
+          "remarks": null,
+          "district_lg_code": 234,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Lohit"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "लोहित"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "लोहित"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "লোহিত"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ലോഹിത്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "લોહિત"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "லோஹித்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "লোহিত"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಲೋಹಿತ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਲੋਹਿਤ"
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "district_code": 3,
+          "district_name": "Lower Dibang Valley",
+          "remarks": null,
+          "district_lg_code": 235,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Lower Dibang Valley"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "निचली दिबांग घाटी"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "निम्न दिबांग खोरे"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "নিম্ন দিবাং উপত্যকা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ലോവർ ദിബാംഗ് താഴ്വര"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "નીચલી દિબાંગ ખીણ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "லோயர் திபாங் பள்ளத்தாக்கு"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "নিচলী দিবাংগ ঘাটী"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಕೆಳಗಿನ ದಿಬಾಂಗ್ ವ್ಯಾಲಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਨਿਚਲੀ ਦੀਵੰਗ ਵੈਲੀ"
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "district_code": 6,
+          "district_name": "Lower Subansiri",
+          "remarks": null,
+          "district_lg_code": 236,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Lower Subansiri"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "निचली सुबनसिरी"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "लोअर सुबनसिरी"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "নিম্ন সুবনশিৰি"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ലോവർ സുബൻസിരി"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "નીચલા સુબનસિરી"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "லோயர் சுபன்சிரி"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "ঈটানগর  নিচলী সুবনসীরী "
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಕೆಳಗಿನ ಸುಬಾನ್ ಸಿರಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਲੋਰ ਸੁਬਨਸਰੀ"
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "district_code": 1,
+          "district_name": "Papum Pore",
+          "remarks": null,
+          "district_lg_code": 237,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Papum Pore"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "पापुम पोर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "पापुम पोर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "পাপুম পোৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "പാപും പോർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "પાપુમ પોર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பாபும் போர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "পপুম পোর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಪಾಪುಂ ಪೊರೆ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਪੱਪੁਮ ਪੋਰ"
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "district_code": 9,
+          "district_name": "Tawang",
+          "remarks": null,
+          "district_lg_code": 238,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Tawang"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "तवांग"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "तवांग"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "টাৱাং"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "തവാങ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "તવાંગ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "தவாங்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "তবাং"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ತಾವಾಂಗ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਤਵਾਂਗ"
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "district_code": 10,
+          "district_name": "Tirap",
+          "remarks": null,
+          "district_lg_code": 239,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Tirap"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "तिरप"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "तिरप"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "তিৰপ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "തിരപ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "તિરપ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "திராப்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "তিরাপ"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ತಿರಾಪ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਤੀਰਾਪ"
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "district_code": 14,
+          "district_name": "Upper Siang",
+          "remarks": null,
+          "district_lg_code": 240,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Upper Siang"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "ऊपरी सियांग"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "उच्च सियांग"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "উচ্চ ছিযাং"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "അപ്പർ സിയാങ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "અપર સિયાંગ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "மேல்சியாங்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "উত্তর চিয়াং"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಮೇಲಿನ ಸಿಯಾಂಗ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਅਪਰ ਸਿਆਂਗ"
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "district_code": 11,
+          "district_name": "Upper Subansiri",
+          "remarks": null,
+          "district_lg_code": 241,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Upper Subansiri"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "ऊपरी सुबनसिरी"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "उच्च सुबनसिरी"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "উচ্চ সুবনশিৰি"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "അപ്പർ സുബൻസിരി"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ઉચ્ચ સુબનસિરી"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "அப்பர் சுபன்சிரி"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "ঊপরী সুনবসীরী"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಮೇಲಿನ ಸುಬಾನ್ ಸಿರಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਅਪਰ ਸਬਾਂਸਰੀ"
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "district_code": 12,
+          "district_name": "West Kameng",
+          "remarks": null,
+          "district_lg_code": 242,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "West Kameng"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "पश्चिम कामेंग"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "पश्चिम कामेंग"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "পশ্চিম কামেং"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "പശ്ചിമ കമേംഗ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "પશ્ચિમ કામેંગ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பஷ்சிம காமேங்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "পশ্চিম কামেং"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಪಶ್ಚಿಮ ಕಾಮೆಂಗ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਵੈਸਟ ਕਮਿੰਗ"
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "district_code": 13,
+          "district_name": "West Siang",
+          "remarks": null,
+          "district_lg_code": 243,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "West Siang"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "पश्चिम सियांग"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "पश्चिम सियांग"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "পশ্চিম ছাং"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "പശ്ചിമ സിയാങ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "પશ્ચિમ સિયાંગ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பஷ்சிம சியாங்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "পশ্চিম চিয়াং"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಪಶ್ಚಿಮ ಸಿಯಾಂಗ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਵੈਸਟ ਸਿਆਂਗ"
+            }
+          ]
+        }
+      ],
+      "state_code": "AR",
+      "zone_id": 4,
+      "state_code_etaal": 12,
+      "langimpl": null,
+      "email_state": "Dio-arn@lsmgr.nic.in",
+      "samb_email": "dmias02@nic.in",
+      "nic_statecor_email": "tasso.habung@nic.in",
+      "samb1_email": "anong.lego@yahoo.com ",
+      "email_sio": "sio-am@hub.nic.in",
+      "email_dmi": "ambar@arun.nic.in",
+      "phone_sio": "0360-212919(O)",
+      "languages": [
+        {
+          "language": 1,
+          "multi_lingual_sname": "Arunachal Pradesh"
+        },
+        {
+          "language": 2,
+          "multi_lingual_sname": "अरुणाचल प्रदेश"
+        },
+        {
+          "language": 3,
+          "multi_lingual_sname": "अरुणाचल प्रदेश"
+        },
+        {
+          "language": 4,
+          "multi_lingual_sname": "অৰুণাচল প্রদেশ"
+        },
+        {
+          "language": 5,
+          "multi_lingual_sname": "അരുണാചൽ പ്രദേശ്"
+        },
+        {
+          "language": 6,
+          "multi_lingual_sname": "અરુણાચલ પ્રદેશ"
+        },
+        {
+          "language": 7,
+          "multi_lingual_sname": "அருணாச்சலப் பிரதேஷ்"
+        },
+        {
+          "language": 8,
+          "multi_lingual_sname": "অরূণাচল প্রদেশ"
+        },
+        {
+          "language": 9,
+          "multi_lingual_sname": "ಅರುಣಾಚಲ ಪ್ರದೇಶ"
+        },
+        {
+          "language": 10,
+          "multi_lingual_sname": "ਅਰੂਨਾਚਲ ਪ੍ਰਦੇਸ਼"
+        },
+        {
+          "language": 13,
+          "multi_lingual_sname": "অরুনাচল প্রাদেশ"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "state_lg_code": 18,
+      "state_name": "Assam",
+      "country": "India",
+      "status": 1,
+      "districts": [
+        {
+          "id": 717,
+          "district_code": 2018,
+          "district_name": "Hojai",
+          "remarks": null,
+          "district_lg_code": 709,
+          "languages": []
+        },
+        {
+          "id": 718,
+          "district_code": 2019,
+          "district_name": "Sribhumi",
+          "remarks": null,
+          "district_lg_code": 293,
+          "languages": []
+        },
+        {
+          "id": 31,
+          "district_code": 5,
+          "district_name": "Barpeta",
+          "remarks": null,
+          "district_lg_code": 280,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Barpeta"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "बारपेटा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "बारपेटा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "বাৰপেটা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ബാർപേട്ട"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "બારપેટા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பார்பேட்டா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "বরপেটা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಬಾರ್ಪೇಟ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਬਾਰਪੇਤਾ"
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "district_code": 4,
+          "district_name": "Bongaigaon",
+          "remarks": null,
+          "district_lg_code": 281,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "BONGAIGAON"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਬੰਗਿਆਗਾਉ"
+            }
+          ]
+        },
+        {
+          "id": 33,
+          "district_code": 6,
+          "district_name": "Cachar",
+          "remarks": null,
+          "district_lg_code": 282,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Cachar"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कछार"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "काचर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কেচাৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കാച്ചർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કેચર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "காச்சார்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "কাচর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಕಚಾರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕੱਚਰ"
+            }
+          ]
+        },
+        {
+          "id": 34,
+          "district_code": 1,
+          "district_name": "Darrang",
+          "remarks": null,
+          "district_lg_code": 283,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Darrang"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "दर्रांग"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "दारंग"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "দাৰং"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ദാരംഗ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "દારંગ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "தர்ரங்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "দারংগ"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ದಾರಾಂಗ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਦਰੰਗ"
+            }
+          ]
+        },
+        {
+          "id": 35,
+          "district_code": 7,
+          "district_name": "Dhemaji",
+          "remarks": null,
+          "district_lg_code": 284,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Dhemaji"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "धेमाजी"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "धेमाजी"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "ধেমাজী"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ധേമാജീ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ધેમાજી"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "தேமஜி"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "ধেমাজী"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಧೇಮಾಜಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਦਮੇਜੀ"
+            }
+          ]
+        },
+        {
+          "id": 36,
+          "district_code": 2,
+          "district_name": "Dhubri",
+          "remarks": null,
+          "district_lg_code": 285,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Dhubri"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "धुबरी"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "धुबरी"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "ধুব্ৰী"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ധുബ്രി"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ધુબરી"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "டுப்ரி"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "ধুবরী"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ದುಭ್ರಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਦੂਪਰੀ"
+            }
+          ]
+        },
+        {
+          "id": 37,
+          "district_code": 9,
+          "district_name": "Dibrugarh",
+          "remarks": null,
+          "district_lg_code": 286,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Dibrugarh"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "डिब्रूगढ़"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "दिब्रूगड"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "টিক্ৰ 'গাও"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ദിബ്രുഗഡ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ડિબ્રૂગઢ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "திப்ருகர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "ডিবরুগঢ়"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ದಿಬ್ರುಘರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਦੀਬਰੂਗੜ"
+            }
+          ]
+        },
+        {
+          "id": 38,
+          "district_code": 10,
+          "district_name": "Goalpara",
+          "remarks": null,
+          "district_lg_code": 287,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Goalpara"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "गोलपारा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "गोलपारा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "গ 'লপাৰা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഗോൾപാറ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ગોલપારા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கோல்பரா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "গোলপাড়া"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಗೊಲ್ಪಾರಾ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਗੋਲਪਾਰਾ"
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "district_code": 11,
+          "district_name": "Golaghat",
+          "remarks": null,
+          "district_lg_code": 288,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Golaghat"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "गोलाघाट"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "गोलाघाट"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "গোলাঘাট"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഗോലാഘട്ട്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ગોલાઘાટ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கோலாகாட்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "গোলাঘাট"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಗೊಲಾ ಘಾಟ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਗੋਲਾਧਾਟ"
+            }
+          ]
+        },
+        {
+          "id": 40,
+          "district_code": 12,
+          "district_name": "Hailakandi",
+          "remarks": null,
+          "district_lg_code": 289,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Hailakandi"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "हैलाकांडी"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "हैलाकांडी"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "হৈলাকাংডি"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഹൈലകണ്ടി"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "હેલાકાંડી"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ஹைலகண்டி"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "হেলাকংডী"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಹೈಲಾಖಾಂಡಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਹੈਲਾਕਾਦੀ"
+            }
+          ]
+        },
+        {
+          "id": 41,
+          "district_code": 13,
+          "district_name": "Jorhat",
+          "remarks": null,
+          "district_lg_code": 290,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Jorhat"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "जोरहाट"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "जोरहाट"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "যোৰহাট"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ജോർഹട്ട്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "જોરહાટ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ஜோரட்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "জোরহট"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಜೋರ್ಹತ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਜੋਰਾਤ"
+            }
+          ]
+        },
+        {
+          "id": 42,
+          "district_code": 3,
+          "district_name": "Kamrup",
+          "remarks": null,
+          "district_lg_code": 291,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Kamrup"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कामरूप"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "कामरूप"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কামৰূপ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കാംരൂപ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કામરૂપ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "காமரூப்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "কামরুপ"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಕಾಮ್ರುಪ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕਮਰੂਪ"
+            }
+          ]
+        },
+        {
+          "id": 43,
+          "district_code": 8,
+          "district_name": "Karbi Anglong",
+          "remarks": null,
+          "district_lg_code": 292,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Karbi Anglong"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कार्बी आंगलोंग"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "कार्बी आंगलोंग"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কাৰ্বী এংলং"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കാർബി ആംഗ്ലോംഗ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કાર્બી આંગલોંગ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கர்பி ஆங்கலாங்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "করবী আলং"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಕರ್ಬಿ ಅಂಗ್ ಲಾಂಗ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕਰਬੀ ਅੰਗਲੋਂਗ"
+            }
+          ]
+        },
+        {
+          "id": 44,
+          "district_code": 14,
+          "district_name": "Karimganj",
+          "remarks": null,
+          "district_lg_code": 293,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Karimganj"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "करीमगंज"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "करीमगंज"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কৰিমাংজ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കരിംഗഞ്ച്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કરીમગંજ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கரீம்கஞ்ச்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "করীমগংজ"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಕರೀಂಗಂಜ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕਰੇਮਗੰਜ"
+            }
+          ]
+        },
+        {
+          "id": 45,
+          "district_code": 15,
+          "district_name": "Kokrajhar",
+          "remarks": null,
+          "district_lg_code": 294,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Kokrajhar"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कोकराझार"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "कोकराझार"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কোকৰাজহৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കോക്രജാർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કોકરાઝાર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கோக்ராஜார்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "কোকরাঝার"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಕೊಕ್ರಜ್ಹಾರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕੋਕਰਾਜਾਹਰ"
+            }
+          ]
+        },
+        {
+          "id": 46,
+          "district_code": 16,
+          "district_name": "Lakhimpur",
+          "remarks": null,
+          "district_lg_code": 295,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Lakhimpur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "लखीमपुर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "लखीमपूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "লক্ষীমপুৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ലഖിംപൂർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "લખીમપુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "லக்கிம்பூர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "লখীমপুর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಲಕ್ಹಿಂಪುರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਲਖੀਮਪੁਰ"
+            }
+          ]
+        },
+        {
+          "id": 47,
+          "district_code": 17,
+          "district_name": "Mangaldoi",
+          "remarks": null,
+          "district_lg_code": 283,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Mangaldoi"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "मंगलदोई"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "मंगलदोई"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "মংগলদোই"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "മംഗൽദോയി"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "મંગલદોઈ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "மங்கள்டோய்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "মংগলদোঈ"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಮಂಗಲ್ದೊಯಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਮੰਗਲਦੋਈ"
+            }
+          ]
+        },
+        {
+          "id": 48,
+          "district_code": 18,
+          "district_name": "Morigaon",
+          "remarks": null,
+          "district_lg_code": 296,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "MORIGAON"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਮਰੀਗਾਉ"
+            }
+          ]
+        },
+        {
+          "id": 49,
+          "district_code": 19,
+          "district_name": "Nagaon",
+          "remarks": null,
+          "district_lg_code": 297,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Nagaon"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "नागांव"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "नागांव"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "নাগাওন"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "നാഗോൺ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "નાગાંવ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "நாகான்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "নৌগাংব"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ನಾಗಾಂವ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਨਾਗੋਨ"
+            }
+          ]
+        },
+        {
+          "id": 50,
+          "district_code": 20,
+          "district_name": "Nalbari",
+          "remarks": null,
+          "district_lg_code": 298,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Nalbari"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "नलबाड़ी"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "नलबाड़ी"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "নলবাৰী"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "നലബാരി"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "નલબાડ઼ી"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "நல்பரி"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "নলবাড়ী"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ನಾಲ್ಬಾರಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਨਾਲਬਰੀ"
+            }
+          ]
+        },
+        {
+          "id": 51,
+          "district_code": 21,
+          "district_name": "North Cachar Hills",
+          "remarks": null,
+          "district_lg_code": 282,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "North Cachar Hills"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "उत्तर कछार हिल्स"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "उत्तर कछार हिल्स"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "উত্তৰ কেচাৰ হিলছ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "വടക്കേ കാച്ചർ കുന്നുകൾ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ઉત્તર કછાર હિલ્સ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "வட காச்சார் மலைகள்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "উত্তর কাচর পহাডী"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಉತ್ತರ ಕಚಾರ್ ಬೆಟ್ಟಗಳು"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਨੋਰਥ ਕੇਚਰ ਹਿਲਜ"
+            }
+          ]
+        },
+        {
+          "id": 52,
+          "district_code": 22,
+          "district_name": "Sibsagar",
+          "remarks": null,
+          "district_lg_code": 300,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Sibsagar"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "शिवसागर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "शिवसागर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "ছিবসাগৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "സിബ്സാഗർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "શિવસાગર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "சிப்சகர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "সিবসাগর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಸಿಬ್ ಸಾಗರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਸਿਬਸਾਗਰ"
+            }
+          ]
+        },
+        {
+          "id": 53,
+          "district_code": 23,
+          "district_name": "Sonitpur",
+          "remarks": null,
+          "district_lg_code": 301,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Sonitpur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "सोनितपुर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "सोनितपूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "সোনীতপুৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "സോനിത്പുർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "સોનિતપુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "சோனித்புர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "সোনীতপুর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಸೊನಿತ್ ಪುರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਸੁਨੇਤਪੁੱਰ"
+            }
+          ]
+        },
+        {
+          "id": 54,
+          "district_code": 24,
+          "district_name": "Tinsukia",
+          "remarks": null,
+          "district_lg_code": 302,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Tinsukia"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "तिनसुकिया"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "तिनसुकिया"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "টিনচুকিয়া"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ടിൻസുകിയ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "તિનસુકિયા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "தின்சுகியா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "তিনসুখিযা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ತಿನ್ ಸುಖಿಯಾ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਤਿੰਨਸੂਕੀਆ "
+            }
+          ]
+        }
+      ],
+      "state_code": "AS",
+      "zone_id": 4,
+      "state_code_etaal": 18,
+      "langimpl": "Y",
+      "email_state": "Dio-asm@lsmgr.nic.in",
+      "samb_email": "dmias02@nic.in",
+      "nic_statecor_email": "asm-cdb@nic.in",
+      "samb1_email": "ceo@asamb.in",
+      "email_sio": "dgs@assam.nic.in",
+      "email_dmi": "da.assam@satyam.net.in",
+      "phone_sio": "0361-260254(O)",
+      "languages": [
+        {
+          "language": 1,
+          "multi_lingual_sname": "Assam"
+        },
+        {
+          "language": 2,
+          "multi_lingual_sname": "असम"
+        },
+        {
+          "language": 3,
+          "multi_lingual_sname": "असम"
+        },
+        {
+          "language": 4,
+          "multi_lingual_sname": "অসম"
+        },
+        {
+          "language": 5,
+          "multi_lingual_sname": "അസം"
+        },
+        {
+          "language": 6,
+          "multi_lingual_sname": "અસમ"
+        },
+        {
+          "language": 7,
+          "multi_lingual_sname": "அசாம்"
+        },
+        {
+          "language": 8,
+          "multi_lingual_sname": "অসম"
+        },
+        {
+          "language": 9,
+          "multi_lingual_sname": "ಅಸ್ಸಾಂ"
+        },
+        {
+          "language": 10,
+          "multi_lingual_sname": "ਅਸਾਮ"
+        },
+        {
+          "language": 13,
+          "multi_lingual_sname": "আশাম"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "state_lg_code": 10,
+      "state_name": "Bihar",
+      "country": "India",
+      "status": 1,
+      "districts": [
+        {
+          "id": 70,
+          "district_code": 96,
+          "district_name": "Kaimur/Bhabhua",
+          "remarks": null,
+          "district_lg_code": 200,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Kaimur/Bhabhua"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कैमूर/भभुआ"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "कैमूर/भभुआ"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কাইমুৰ/ভাভুৱা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കൈമൂർ/ഭഭുവ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કૈમૂર/ભભુઆ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கைமூர்/பபுவா"
+            }
+          ]
+        },
+        {
+          "id": 55,
+          "district_code": 19,
+          "district_name": "Araria",
+          "remarks": null,
+          "district_lg_code": 188,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Araria"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "अरारिया"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "अरारिया"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "আৰাৰিয়া"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "അരരിയ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "અરારિયા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "அராரியா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "অররিযা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಆರಾರಿಯಾ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਅਰੇਰੀਆ"
+            }
+          ]
+        },
+        {
+          "id": 57,
+          "district_code": 20,
+          "district_name": "Aurangabad",
+          "remarks": null,
+          "district_lg_code": 189,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Aurangabad"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "औरंगाबाद"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "औरंगाबाद"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "ঔৰংগাবাদ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഔറംഗബാദ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ઔરંગાબાદ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "அவுரங்காபாத்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "ঔরংগাবাদ"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಔರಂಗಾಬಾದ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਅੋਰੰਗਾਬਾਦ"
+            }
+          ]
+        },
+        {
+          "id": 58,
+          "district_code": 21,
+          "district_name": "Banka",
+          "remarks": null,
+          "district_lg_code": 190,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Banka"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "बांका"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "बांका"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "বাংকা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ബങ്ക"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "બાંકા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பாங்கா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "বাংকা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಬಾಂಕ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਬਨਕਾ"
+            }
+          ]
+        },
+        {
+          "id": 59,
+          "district_code": 1,
+          "district_name": "Begusarai",
+          "remarks": null,
+          "district_lg_code": 191,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Begusarai"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "बेगूसराय"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "बेगूसराय"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "বেগূসরায"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ബേഗുസരൈ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "બેગૂસરાય"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பேகுசரை"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "বেগুসরায"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಬೆಗುಸಾರಾಯಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਬੀਗੁਸਾਰਾਏ"
+            }
+          ]
+        },
+        {
+          "id": 60,
+          "district_code": 2,
+          "district_name": "Bhagalpur",
+          "remarks": null,
+          "district_lg_code": 192,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Bhagalpur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "भागलपुर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "भागलपूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "ভাগলপুর"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഭാഗൽപൂർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ભાગલપુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பாகல்பூர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "ভাগলপুর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಭಗಲ್ ಪುರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਬਹਘਾਲਪੁਰ"
+            }
+          ]
+        },
+        {
+          "id": 61,
+          "district_code": 23,
+          "district_name": "Bhojpur",
+          "remarks": null,
+          "district_lg_code": 193,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Bhojpur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "भोजपुर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "भोजपूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "ভোজপুৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഭോജ്പുർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ભોજપુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "போஜ்புர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "ভোজপুর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಭೋಜ್ ಪುರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਭੋਜਪੁਰ"
+            }
+          ]
+        },
+        {
+          "id": 62,
+          "district_code": 25,
+          "district_name": "Buxar",
+          "remarks": null,
+          "district_lg_code": 194,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Buxar"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "बक्सर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "बक्सर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "বক্সার"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ബക്സർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "બક્સર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பக்ஸர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "বক্সর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಬುಕ್ಸಾರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਬੁਕਸਰ"
+            }
+          ]
+        },
+        {
+          "id": 63,
+          "district_code": 55,
+          "district_name": "Chhapra",
+          "remarks": null,
+          "district_lg_code": 218,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Chhapra"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "छपरा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "छपरा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "ছপ্ৰা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഛപ്രാ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "છપરા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "சப்ரா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "ছপরা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಚ್ಚಪ್ರ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਛਪਰਾ"
+            }
+          ]
+        },
+        {
+          "id": 64,
+          "district_code": 4,
+          "district_name": "Darbhanga",
+          "remarks": null,
+          "district_lg_code": 195,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Darbhanga"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "दरभंगा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "दरभंगा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "দৰভংগা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ദർഭംഗ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "દરભંગા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "தர்பங்கா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "দরভংগা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ದರ್ ಭಾಂಗ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਦਰਬਹਾਂਗੋ"
+            }
+          ]
+        },
+        {
+          "id": 65,
+          "district_code": 26,
+          "district_name": "East Champaran/ Motihari",
+          "remarks": null,
+          "district_lg_code": 213,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "East Champaran/ Motihari"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "पूर्वी चंपारण/मोतिहारी"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "पूर्व चंपारण/मोतिहारी"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "ইষ্ট চম্পাৰণ/মোতিহাৰী"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഈസ്റ്റ് ചമ്പാരൻ/മോത്തിഹാരി"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "પૂર્વ ચંપારણ/મોતિહારી"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கிழக்கு சம்பாரண்/மோதிஹரி"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "পূর্বী চম্পারন"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಪೂರ್ವ ಚಂಪರಾನ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਈਸਟਚੰਪਾਰਨ"
+            }
+          ]
+        },
+        {
+          "id": 66,
+          "district_code": 9,
+          "district_name": "Gaya",
+          "remarks": null,
+          "district_lg_code": 196,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Gaya"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "गया"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "गया"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "গয়া"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഗയ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ગયા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "க்யா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "গযা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಗಯಾ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਗਯਾ"
+            }
+          ]
+        },
+        {
+          "id": 67,
+          "district_code": 30,
+          "district_name": "Gopalgang",
+          "remarks": null,
+          "district_lg_code": 197,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Gopalgang"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "गोपालगंज"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "गोपालगंज"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "গোপালগংগ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഗോപാലഗംഗ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ગોપાલગંજ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கோபால்காங்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "গোপালগংজ"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಗೋಪಾಲ್ ಗಂಜ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਗੋਪਾਲਗੰਗ"
+            }
+          ]
+        },
+        {
+          "id": 68,
+          "district_code": 32,
+          "district_name": "Jamui",
+          "remarks": null,
+          "district_lg_code": 198,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Jamui"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "जमुई"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "जमुई"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "জমুই"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ജമുയി"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "જમુઈ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ஜமுயி"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "জমুঈ"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಜಾಮುಯಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਜਮੁਈ"
+            }
+          ]
+        },
+        {
+          "id": 69,
+          "district_code": 33,
+          "district_name": "Jehanabad",
+          "remarks": null,
+          "district_lg_code": 199,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Jehanabad"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "जहानाबाद"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "जहानाबाद"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "জেহানাবাদ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ജഹാനാബാദ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "જહાનાબાદ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ஜஹாநாபாத்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "জহানাবাদ"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಜೆಹನಾಬಾದ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਜੇਹਾਨਬਾਦ"
+            }
+          ]
+        },
+        {
+          "id": 71,
+          "district_code": 11,
+          "district_name": "Kaithar",
+          "remarks": null,
+          "district_lg_code": 201,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Kaithar"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कैथार"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "कैथार"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কাইথাৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കൈത്താർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કૈથાર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கைத்தர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "কটিহার"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಖೈತಾರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕੈਥਾਰ"
+            }
+          ]
+        },
+        {
+          "id": 72,
+          "district_code": 34,
+          "district_name": "Khagaria",
+          "remarks": null,
+          "district_lg_code": 202,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Khagaria"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "खगड़िया"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "खगड़िया"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "খগড়িয়া"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഖഗാരിയ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ખગડ઼િયા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ககாரியா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "খগড়িযা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಖಗಾರಿಯಾ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਖਜਾਰੀਆ"
+            }
+          ]
+        },
+        {
+          "id": 73,
+          "district_code": 35,
+          "district_name": "Kishanganj",
+          "remarks": null,
+          "district_lg_code": 203,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Kishanganj"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "किशनगंज"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "किशनगंज"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কিষাণগঞ্জ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കിഷാൻഗഞ്ച്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કિશનગંજ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கிஷாங்கஞ்ச்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "কিশনগংজ"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಕಿಶನ್ ಗಂಜ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕਿਸਨਗੰਜ"
+            }
+          ]
+        },
+        {
+          "id": 74,
+          "district_code": 52,
+          "district_name": "Luckeesarai",
+          "remarks": null,
+          "district_lg_code": 204,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Luckeesarai"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "लकीसराय"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "लखीसराय"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "লাকীচৰাই"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഭാഗ്യസാരൈ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "લકીસરાય"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "லக்கேசரை"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "লক্খীসরায"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಲಕ್ಕೀಸಾರಾಯಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਲੁਕੇਸਰਾਏ"
+            }
+          ]
+        },
+        {
+          "id": 75,
+          "district_code": 38,
+          "district_name": "Madhepura",
+          "remarks": null,
+          "district_lg_code": 205,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Madhepura"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "मधेपुरा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "मधेपुरा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "মাধেপুৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "മാധപുര"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "મધેપુરા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "மாத்ரேபுரா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "মধেপুরা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಮಾಧೆಪುರ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਮਧੇਪੁਰਾ"
+            }
+          ]
+        },
+        {
+          "id": 76,
+          "district_code": 12,
+          "district_name": "Madhubani",
+          "remarks": null,
+          "district_lg_code": 206,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Madhubani"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "मधुबनी"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "मधुबनी"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "মধুবনী"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "മധുബാണി"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "મધુબની"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "மதுபானி"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "মধুবনী"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಮಧುಬಾನಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਮਧੂਬਾਨੀ"
+            }
+          ]
+        },
+        {
+          "id": 77,
+          "district_code": 39,
+          "district_name": "Munghair",
+          "remarks": null,
+          "district_lg_code": 207,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Munghair"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "मुंघैर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "मुंघैर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "মুঘেইৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "മുന്ഘൈര്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "મુંઘેર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "முகலாயர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "মুংগের"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಮುಂಗ್ಹೈರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਮੁੰਗਘੇਰ"
+            }
+          ]
+        },
+        {
+          "id": 78,
+          "district_code": 13,
+          "district_name": "Muzaffarpur",
+          "remarks": null,
+          "district_lg_code": 208,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Muzaffarpur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "मुजफ्फरपुर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "मुझफ्फरपूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "মুজাফফৰপুৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "മുസാഫർപൂർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "મુઝફ્ફરપુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "முசாபர்பூர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "মুজফ্ফরপুর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಮುಝಾಫರ್ ಪುರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਮੁਜਾਫਰਪੁੱਰ"
+            }
+          ]
+        },
+        {
+          "id": 79,
+          "district_code": 40,
+          "district_name": "Nalanda",
+          "remarks": null,
+          "district_lg_code": 209,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Nalanda"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "नालंदा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "नालंदा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "নালন্দা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "നാലന്ദ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "નાલંદા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "நாலந்தா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "নালান্দা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ನಳಂದ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਨਾਲੰਦਾ"
+            }
+          ]
+        },
+        {
+          "id": 80,
+          "district_code": 41,
+          "district_name": "Nawada",
+          "remarks": null,
+          "district_lg_code": 210,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Nawada"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "नवादा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "नवाडा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "নৱাদা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "നവാഡ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "નવાદા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "நவாடா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "নবাদা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ನಾವಾಡ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਨਵਾੜਾ"
+            }
+          ]
+        },
+        {
+          "id": 81,
+          "district_code": 14,
+          "district_name": "Patna",
+          "remarks": null,
+          "district_lg_code": 212,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Patna"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "पटना"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "पटना"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "পাটনা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "പാറ്റ്ന"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "પટના"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பாட்னா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "পটনা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಪಾಟ್ನಾ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਪਟਨਾ"
+            }
+          ]
+        },
+        {
+          "id": 82,
+          "district_code": 15,
+          "district_name": "Purnea",
+          "remarks": null,
+          "district_lg_code": 214,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Purnea"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "पूर्णिया"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "पूर्णिया"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "পূৰ্ণিয়া"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "പൂർണ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "પૂર્ણિયા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பூர்ணா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "পূর্ণিযা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಪುರ್ನಿಯಾ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਪੁਰਨੀਆ"
+            }
+          ]
+        },
+        {
+          "id": 83,
+          "district_code": 17,
+          "district_name": "Rohtas",
+          "remarks": null,
+          "district_lg_code": 215,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Rohtas"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "रोहतास"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "रोहतास"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "ৰোহতাছ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "റോഹ്താസ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "રોહતાસ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ரோத்தாஸ்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "রোহতাস"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ರೋಹ್ತಾಸ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਰੋਹਤਾਸ"
+            }
+          ]
+        },
+        {
+          "id": 84,
+          "district_code": 44,
+          "district_name": "Saharsa",
+          "remarks": null,
+          "district_lg_code": 216,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Saharsa"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "सहरसा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "सहरसा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "সহৰসা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "സഹർസ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "સહરસા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "சஹார்ஸா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "সহরসা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಸರ್ಹಾಸ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਸਹਾਰਸਾ"
+            }
+          ]
+        },
+        {
+          "id": 85,
+          "district_code": 46,
+          "district_name": "Samastipur",
+          "remarks": null,
+          "district_lg_code": 217,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Samastipur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "समस्तीपुर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "समस्तीपुर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "সমস্তীপুর"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "സമസ്തീപുര"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "સમસ્તીપુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "சமஸ்திபூர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "সমস্তীপুর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಸಮಷ್ಠಿಪುರ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਸਮਾਸਤੀਪੁਰ"
+            }
+          ]
+        },
+        {
+          "id": 86,
+          "district_code": 47,
+          "district_name": "Saran",
+          "remarks": null,
+          "district_lg_code": 218,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Saran"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "सरन"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "सरन"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "সাৰণ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ശരൺ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "સરન"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "சரண்யா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "সারন"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಸಾರಾನ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਸਰਨ"
+            }
+          ]
+        },
+        {
+          "id": 87,
+          "district_code": 53,
+          "district_name": "Sheikhpura",
+          "remarks": null,
+          "district_lg_code": 219,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Sheikhpura"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "शेखपुरा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "शेखपुरा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "শেখপুৰা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ശൈഖ് പുര"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "શેખપુરા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ஷேக்புரா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "শেখপুরা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಶೇಖ್ ಪುರ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਸੇਖੂਪੁਰਾ"
+            }
+          ]
+        },
+        {
+          "id": 88,
+          "district_code": 54,
+          "district_name": "Sheohar",
+          "remarks": null,
+          "district_lg_code": 220,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Sheohar"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "शेहर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "शेहर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "শেওহৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഷോഹർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "શેહર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ஷோஹர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "শিবহর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಶಿಯೋಹಾರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ੇਸੇTਹਰ"
+            }
+          ]
+        },
+        {
+          "id": 89,
+          "district_code": 48,
+          "district_name": "Sitamarhi",
+          "remarks": null,
+          "district_lg_code": 221,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Sitamarhi"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "सीतामढ़ी"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "सीतामढ़ी"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "সীতামঢ়ী"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "സീതാമഢ഼ീ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "સીતામઢ઼ી"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "சீதாமர்ஹி"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "সীতামঢ়ী"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಸಿತಾಮರ್ಹಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਸੀਤਾਮਰਹੀ"
+            }
+          ]
+        },
+        {
+          "id": 90,
+          "district_code": 18,
+          "district_name": "Siwan",
+          "remarks": null,
+          "district_lg_code": 222,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Siwan"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "सीवान"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "सीवान"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "চিৱান"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "സിവാൻ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "સીવાન"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "சிவான்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "সিবান"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಸೀವಾನ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਸੀਵਾਨ"
+            }
+          ]
+        },
+        {
+          "id": 91,
+          "district_code": 49,
+          "district_name": "Supaul",
+          "remarks": null,
+          "district_lg_code": 223,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Supaul"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "सुपौल"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "सुपौल"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "চুপৌল"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "സുപാൽ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "સુપૌલ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "சுபால்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "সুপৌল"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಸುಪಾಲ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਸੁਪੋਲ"
+            }
+          ]
+        },
+        {
+          "id": 92,
+          "district_code": 50,
+          "district_name": "Vaishali",
+          "remarks": null,
+          "district_lg_code": 224,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Vaishali"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "वैशाली"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "वैशाली"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "বৈশালী"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "വൈശാല്യ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "વૈશાલી"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "வைஷாலி"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "বৈশলী"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ವೈಶಾಲಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਵੈਸਾਲੀ"
+            }
+          ]
+        },
+        {
+          "id": 93,
+          "district_code": 51,
+          "district_name": "West Chambaran",
+          "remarks": null,
+          "district_lg_code": 211,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "West Chambaran"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "पश्चिम चम्बरन"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "पश्चिम चंपारण"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "পশ্চিম চাম্বাৰণ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "പശ്ചിമ ചമ്പാരൻ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "પશ્ચિમ ચમ્બરન"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பஷ்சிம சாம்பாரன்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "পশ্চিমী চম্পারন"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಪಶ್ಚಿಮ ಚಂಪರಾನ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਵੈਸਟ ਚੰਬਰਾਨ"
+            }
+          ]
+        },
+        {
+          "id": 56,
+          "district_code": 94,
+          "district_name": "Arwal",
+          "remarks": null,
+          "district_lg_code": 611,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Arwal"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "अरवल"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "अरवल"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "আৰৱাল"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "അർവാൾ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "અરવલ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "அர்வால்"
+            }
+          ]
+        }
+      ],
+      "state_code": "BI",
+      "zone_id": 3,
+      "state_code_etaal": 10,
+      "langimpl": "Y",
+      "email_state": "Dio-bih@lsmgr.nic.in",
+      "samb_email": "dmibi02@nic.in",
+      "nic_statecor_email": "prakash.mahanta@nic.in",
+      "samb1_email": null,
+      "email_sio": "sio-bih@nic.in",
+      "email_dmi": "bipanam@hotmail.com",
+      "phone_sio": "0612-220964(O)",
+      "languages": [
+        {
+          "language": 1,
+          "multi_lingual_sname": "Bihar"
+        },
+        {
+          "language": 2,
+          "multi_lingual_sname": "बिहार"
+        },
+        {
+          "language": 3,
+          "multi_lingual_sname": "बिहार"
+        },
+        {
+          "language": 4,
+          "multi_lingual_sname": "বিহাৰ"
+        },
+        {
+          "language": 5,
+          "multi_lingual_sname": "ബീഹാർ"
+        },
+        {
+          "language": 6,
+          "multi_lingual_sname": "બિહાર"
+        },
+        {
+          "language": 7,
+          "multi_lingual_sname": "பீகாரில்"
+        },
+        {
+          "language": 8,
+          "multi_lingual_sname": "বিহার"
+        },
+        {
+          "language": 9,
+          "multi_lingual_sname": "ಬಿಹಾರ್"
+        },
+        {
+          "language": 10,
+          "multi_lingual_sname": "ਬਿਹਾਰ"
+        },
+        {
+          "language": 13,
+          "multi_lingual_sname": "বিহার"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "state_lg_code": 4,
+      "state_name": "Chandigarh",
+      "country": "India",
+      "status": 1,
+      "districts": [
+        {
+          "id": 94,
+          "district_code": 1,
+          "district_name": "Chandigarh",
+          "remarks": null,
+          "district_lg_code": 44,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Chandigarh"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "चंडीगढ़"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "चंदीगड"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "চণ্ডিগড়"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഛണ്ഡിഗഡ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ચંદીગઢ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "சண்டிகரில்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "চংডীগঢ়"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಚಂಢೀಘರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਚੰਡੀਗੜ੍ਹ"
+            }
+          ]
+        }
+      ],
+      "state_code": "CH",
+      "zone_id": 1,
+      "state_code_etaal": 4,
+      "langimpl": "Y",
+      "email_state": null,
+      "samb_email": "dmich01@nic.in",
+      "nic_statecor_email": "sankum@nic.in",
+      "samb1_email": "mndbdpb-chd@nic.in",
+      "email_sio": "sio@chd.nic.in",
+      "email_dmi": "dc@chdut.ren.nic.in",
+      "phone_sio": "0172-743208(O)",
+      "languages": [
+        {
+          "language": 1,
+          "multi_lingual_sname": "Chandigarh"
+        },
+        {
+          "language": 2,
+          "multi_lingual_sname": "चंडीगढ़"
+        },
+        {
+          "language": 3,
+          "multi_lingual_sname": "चंदीगड"
+        },
+        {
+          "language": 4,
+          "multi_lingual_sname": "চণ্ডিগড়"
+        },
+        {
+          "language": 5,
+          "multi_lingual_sname": "ഛണ്ഡിഗഡ്"
+        },
+        {
+          "language": 6,
+          "multi_lingual_sname": "ચંદીગઢ"
+        },
+        {
+          "language": 7,
+          "multi_lingual_sname": "சண்டிகரில்"
+        },
+        {
+          "language": 8,
+          "multi_lingual_sname": "চণ্ডীগঢ"
+        },
+        {
+          "language": 9,
+          "multi_lingual_sname": "ಚಂಢೀಘರ್"
+        },
+        {
+          "language": 10,
+          "multi_lingual_sname": "ਚੰਡੀਗੜ"
+        },
+        {
+          "language": 13,
+          "multi_lingual_sname": "চান্দিগড়"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "state_lg_code": 22,
+      "state_name": "Chattisgarh",
+      "country": "India",
+      "status": 1,
+      "districts": [
+        {
+          "id": 107,
+          "district_code": 8,
+          "district_name": "Janjgeer-Champa",
+          "remarks": null,
+          "district_lg_code": 379,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Janjgir"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "जांजगीर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "जांजगीर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "জাংজগিৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ജഞ്ജ്ഗിർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "જાંજગીર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ஜான்ஜ்கீர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "জংজগির"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಜಂಜ್ಗಿರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਜੰਜਗਿਰ"
+            }
+          ]
+        },
+        {
+          "id": 114,
+          "district_code": 7,
+          "district_name": "Koriya",
+          "remarks": null,
+          "district_lg_code": 384,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Koria"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कोरिया"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "कोरिया"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কোৰিয়া"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കോരിയ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કોરિયા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கோரியா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "কোরিযা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಕೊರಿಯ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕੋਰੀਆ"
+            }
+          ]
+        },
+        {
+          "id": 96,
+          "district_code": 50,
+          "district_name": "Balodabazar",
+          "remarks": null,
+          "district_lg_code": 644,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Balodabazar"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "बालोदाबाजार"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "बलौदाबाजार"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "বালোদবাজার"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ബാലോദബസാർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "બાલોદાબાજાર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பலோதாபஜார்"
+            }
+          ]
+        },
+        {
+          "id": 97,
+          "district_code": 55,
+          "district_name": "Balrampur",
+          "remarks": null,
+          "district_lg_code": 649,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Balrampur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "बलरामपुर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "बलरामपूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "বলৰামপুৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ബൽരാംപൂർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "બલરામપુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பலராம்பூர்"
+            }
+          ]
+        },
+        {
+          "id": 99,
+          "district_code": 49,
+          "district_name": "Bemetara",
+          "remarks": null,
+          "district_lg_code": 650,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Bemetara"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "बेमेतरा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "बेमेतरा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "বেমেতৰা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ബേമ്താര"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "બેમેતરા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பேம்தாரா"
+            }
+          ]
+        },
+        {
+          "id": 105,
+          "district_code": 51,
+          "district_name": "Gariyaband",
+          "remarks": null,
+          "district_lg_code": 645,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Gariyaband"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "गरियाबंद"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "गरियाबंद"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "গাৰিয়াবন্দ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഗരിയാബാന്ദ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ગરિયાબંદ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கரியாபந்த்"
+            }
+          ]
+        },
+        {
+          "id": 740,
+          "district_code": 2041,
+          "district_name": "Gourela Pendra Marwahi",
+          "remarks": null,
+          "district_lg_code": 734,
+          "languages": []
+        },
+        {
+          "id": 741,
+          "district_code": 2042,
+          "district_name": "Khairagarh Chhuikhadan Gandai",
+          "remarks": null,
+          "district_lg_code": 759,
+          "languages": []
+        },
+        {
+          "id": 112,
+          "district_code": 56,
+          "district_name": "Kondagaon",
+          "remarks": null,
+          "district_lg_code": 643,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Kondagaon"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कोंडागांव"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "कोंडागांव"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কোণ্ডাগাঁও"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കോണ്ടഗാവ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કોંડાગાંવ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கோண்டகான்"
+            }
+          ]
+        },
+        {
+          "id": 742,
+          "district_code": 2043,
+          "district_name": "Manendragarh Chirmiri Bhartpur",
+          "remarks": null,
+          "district_lg_code": 760,
+          "languages": []
+        },
+        {
+          "id": 743,
+          "district_code": 2044,
+          "district_name": "Mohla Manpur Ambagarh Chouki",
+          "remarks": null,
+          "district_lg_code": 761,
+          "languages": []
+        },
+        {
+          "id": 116,
+          "district_code": 53,
+          "district_name": "Mungeli",
+          "remarks": null,
+          "district_lg_code": 647,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Mungeli"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "मुंगेली"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "मुंगेली"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "মুংগেলি"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "മുംഗേലി"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "મુંગેલી"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "முங்கேலி"
+            }
+          ]
+        },
+        {
+          "id": 744,
+          "district_code": 2045,
+          "district_name": "Sakti",
+          "remarks": null,
+          "district_lg_code": 762,
+          "languages": []
+        },
+        {
+          "id": 745,
+          "district_code": 2046,
+          "district_name": "Sarangarh Bilaigarh",
+          "remarks": null,
+          "district_lg_code": 763,
+          "languages": []
+        },
+        {
+          "id": 122,
+          "district_code": 48,
+          "district_name": "Sukma",
+          "remarks": null,
+          "district_lg_code": 642,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Sukma"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "सुकमा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "सुकमा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "সুকমা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "സുക്മ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "સુકમા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "சுக்மா"
+            }
+          ]
+        },
+        {
+          "id": 123,
+          "district_code": 54,
+          "district_name": "Surajpur",
+          "remarks": null,
+          "district_lg_code": 648,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Surajpur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "सूरजपुर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "सूरजपूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "সুৰজপুৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "സൂരജ്പുർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "સૂરજપુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "சூரஜ்பூர்"
+            }
+          ]
+        },
+        {
+          "id": 98,
+          "district_code": 18,
+          "district_name": "Bastar",
+          "remarks": null,
+          "district_lg_code": 374,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Bastar"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "बस्तर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "बस्तर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "বস্তৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ബസ്തർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "બસ્તર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பாஸ்தர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "বস্তর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಬಸ್ತಾರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਬਾਸਤਰ"
+            }
+          ]
+        },
+        {
+          "id": 100,
+          "district_code": 16,
+          "district_name": "Bijapur",
+          "remarks": null,
+          "district_lg_code": 636,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Bijapur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "बीजापुर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "विजापूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "বিজাপুৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ബിജാപൂർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "બીજાપુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பீஜபூர்"
+            }
+          ]
+        },
+        {
+          "id": 101,
+          "district_code": 21,
+          "district_name": "Bilaspur",
+          "remarks": null,
+          "district_lg_code": 375,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Bilaspur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "बिलासपुर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "बिलासपूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "বিলাসপুৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ബിലാസ്പൂർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "બિલાસપુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பிலாஸ்பூர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "বিলাসপুর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಬಿಲಾಸ್ ಪುರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਬੀਲਾਸਪੁਰ"
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "district_code": 1,
+          "district_name": "Dantewada",
+          "remarks": null,
+          "district_lg_code": 376,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Dantewada"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "दंतेवाड़ा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "दंतेवाडा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "দন্তেৱাড়া"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ദന്തേവാഡ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "દંતેવાડા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "தந்தேவாடா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "দাংতেবাড়া"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ದಂತೆವಾಡ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਦੰਤ ਵਾਲਾ"
+            }
+          ]
+        },
+        {
+          "id": 103,
+          "district_code": 3,
+          "district_name": "Dhamtari",
+          "remarks": null,
+          "district_lg_code": 377,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Dhamtari"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "धमतरी"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "धमतरी"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "ধমতাৰী"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ധംതരി"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ધમતરી"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "தம்தாரி"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "ধমতারী"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಧಾಮ್ ತಾರಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਦਮਧਾਰੀ"
+            }
+          ]
+        },
+        {
+          "id": 104,
+          "district_code": 26,
+          "district_name": "Durg",
+          "remarks": null,
+          "district_lg_code": 378,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Durg"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "दुर्ग"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "दुर्ग"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "দুৰ্গ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ദുർഗ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "દુર્ગ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "துர்க்கை"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "দুর্গ"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ದುರ್ಗ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਦੁਰਗ"
+            }
+          ]
+        },
+        {
+          "id": 106,
+          "district_code": 12,
+          "district_name": "Jagdalpur",
+          "remarks": null,
+          "district_lg_code": 374,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Jagdalpur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "जगदलपुर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "जगदलपूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "জগদলপুৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ജഗദല്പൂർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "જગદલપુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ஜக்தல்பூர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "জগদলপুর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಜಗದಾಲ್ ಪುರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਜਗਦਾਪੁੱਰ"
+            }
+          ]
+        },
+        {
+          "id": 108,
+          "district_code": 2,
+          "district_name": "Jashpur",
+          "remarks": null,
+          "district_lg_code": 380,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Jashpur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "जशपुर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "जशपूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "জশপুৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ജഷ്പൂർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "જશપુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ஜஷ்பூர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "জসপুর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಜಶ್ಪುರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "੦ੋਪੁਰ"
+            }
+          ]
+        },
+        {
+          "id": 109,
+          "district_code": 13,
+          "district_name": "Kabirdham",
+          "remarks": null,
+          "district_lg_code": 382,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Kabirdham"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कबीरधाम"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "कबीरधाम"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কবীরধাম"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കബീർദാം"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કબીરધામ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கபிர்தம்"
+            }
+          ]
+        },
+        {
+          "id": 110,
+          "district_code": 4,
+          "district_name": "Kanker",
+          "remarks": null,
+          "district_lg_code": 381,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Kanker"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कांकेर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "कांकेर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কাংকেৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കാങ്കേർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કાંકર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கான்கர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "কনকের"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಕಾಂಕರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕਨਕਰ"
+            }
+          ]
+        },
+        {
+          "id": 111,
+          "district_code": 5,
+          "district_name": "Kawardha",
+          "remarks": null,
+          "district_lg_code": 382,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Kawardha"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कवर्धा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "कवर्धा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কাৱৰধা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കാവർധ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કવર્ધા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கவர்த்தா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "কবর্ধা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಖಾರ್ವಾಧ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕਾਵਾਰਧਾ"
+            }
+          ]
+        },
+        {
+          "id": 113,
+          "district_code": 6,
+          "district_name": "Korba",
+          "remarks": null,
+          "district_lg_code": 383,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Korba"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "कोरबा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "कोरबा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "কোৰবা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "കോർബ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "કોરબા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "கோர்பா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "কোরবা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಕೊರ್ಬ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਕੋਰਬਾ"
+            }
+          ]
+        },
+        {
+          "id": 115,
+          "district_code": 9,
+          "district_name": "Mahasamund",
+          "remarks": null,
+          "district_lg_code": 385,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Mahasamund"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "महासमुंद"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "महासमुंद"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "মহাসমুন্দ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "മഹാസമുന്ദ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "મહાસમુંદ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "மஹாசுந்திரா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "মহেশামুংড"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಮಹಾಸಮುಂದ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਮਹੇਸਮੁੰਡ"
+            }
+          ]
+        },
+        {
+          "id": 117,
+          "district_code": 14,
+          "district_name": "Narayanpur",
+          "remarks": null,
+          "district_lg_code": 637,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Narayanpur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "नारायणपुर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "नारायणपूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "নাৰায়ণপুৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "നാരായണപൂർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "નારાયણપુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "நாராயணபூர்"
+            }
+          ]
+        },
+        {
+          "id": 118,
+          "district_code": 15,
+          "district_name": "North Bastar",
+          "remarks": null,
+          "district_lg_code": 374,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "North Bastar"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "उत्तर बस्तर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "उत्तर बस्तर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "উত্তৰ বস্তৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "വടക്കേ ബസ്തർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ઉત્તર બસ્તર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "வட பாஸ்தர்"
+            }
+          ]
+        },
+        {
+          "id": 119,
+          "district_code": 36,
+          "district_name": "Raigarh",
+          "remarks": null,
+          "district_lg_code": 386,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Raigarh"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "रायगढ़"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "रायगढ"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "ৰাইগড়"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "റായഗഡ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "રાયગઢ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ராய்கட்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "রাযগঢ়"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ರಾಯಿಘರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਰਾਏਗੜ"
+            }
+          ]
+        },
+        {
+          "id": 120,
+          "district_code": 10,
+          "district_name": "Raipur",
+          "remarks": null,
+          "district_lg_code": 387,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Raipur"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "रायपुर"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "रायपूर"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "ৰায়পুৰ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "റായ്പൂർ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "રાયપુર"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ராய்ப்பூர்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "রাযপুর"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ರಾಯಿಪುರ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਰਾਏਪੁਰ"
+            }
+          ]
+        },
+        {
+          "id": 121,
+          "district_code": 11,
+          "district_name": "Rajnandgaon",
+          "remarks": null,
+          "district_lg_code": 388,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Rajnandgaon"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "राजनांदगांव"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "राजनांदगाव"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "ৰাজনন্দগাঁৱ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "രാജ്നന്ദഗാവ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "રાજનાંદગાંવ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ராஜ்நந்தகான்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "রাজনংদগাংব"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ರಾಜ್ ನಂದಗಾಂವ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਰਾਜਨਦਗਾਉ"
+            }
+          ]
+        },
+        {
+          "id": 124,
+          "district_code": 47,
+          "district_name": "Surguja",
+          "remarks": null,
+          "district_lg_code": 389,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Surguja"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "सर्गुजा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "सर्गुजा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "সুৰগুজা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "സർഗുജ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "સર્ગુજા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "ஸர்குஜா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "সুরগুজা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಸುರ್ಗುಜ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਸੁਰਗੁਜਾ"
+            }
+          ]
+        },
+        {
+          "id": 95,
+          "district_code": 52,
+          "district_name": "Balod",
+          "remarks": null,
+          "district_lg_code": 646,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Balod"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "बालोद"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "बालोद"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "বালোদ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ബാലോഡ്"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "બાલોદ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "பலோத்"
+            }
+          ]
+        }
+      ],
+      "state_code": "CG",
+      "zone_id": 2,
+      "state_code_etaal": 22,
+      "langimpl": "Y",
+      "email_state": "dio-cg@lsmgr.nic.in",
+      "samb_email": "dirmkti@mp.nic.in",
+      "nic_statecor_email": "tnsingh@nic.in",
+      "samb1_email": null,
+      "email_sio": "sio-cg@nic.in",
+      "email_dmi": null,
+      "phone_sio": null,
+      "languages": [
+        {
+          "language": 1,
+          "multi_lingual_sname": "Chattisgarh"
+        },
+        {
+          "language": 2,
+          "multi_lingual_sname": "छत्तीसगढ़"
+        },
+        {
+          "language": 3,
+          "multi_lingual_sname": "छत्तीसगड"
+        },
+        {
+          "language": 4,
+          "multi_lingual_sname": "ছত্তিশগড়"
+        },
+        {
+          "language": 5,
+          "multi_lingual_sname": "ചത്തീസ്ഗഡ്"
+        },
+        {
+          "language": 6,
+          "multi_lingual_sname": "છતીસગઢ"
+        },
+        {
+          "language": 7,
+          "multi_lingual_sname": "சத்தீஸ்கர்"
+        },
+        {
+          "language": 8,
+          "multi_lingual_sname": "ছত্তীসগঢ"
+        },
+        {
+          "language": 9,
+          "multi_lingual_sname": "ಚತ್ತಿಸ್ ಘಢ್"
+        },
+        {
+          "language": 10,
+          "multi_lingual_sname": "ਛੱਤੀਸਗੜ"
+        },
+        {
+          "language": 13,
+          "multi_lingual_sname": "ছাটিস্গড়"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "state_lg_code": 26,
+      "state_name": "Dadra and Nagar Haveli",
+      "country": "India",
+      "status": 1,
+      "districts": [
+        {
+          "id": 126,
+          "district_code": 2,
+          "district_name": "Silvassa",
+          "remarks": null,
+          "district_lg_code": 463,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Silvassa"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "सिलवासा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "सिल्वासा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "চিলভাছা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "സിൽവാസ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "સિલવાસા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "சில்வாசா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "সিলবাসা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಸಿಲ್ ವಸ್ಸ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਸਿਲਵਾਸਾ"
+            }
+          ]
+        },
+        {
+          "id": 125,
+          "district_code": 1,
+          "district_name": "Dadra & Nagar Haveli",
+          "remarks": null,
+          "district_lg_code": 465,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Dadra & Nagar Haveli"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "दादरा और नगर हवेली"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "दादरा व नगर हवेली"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "দাদৰা আৰু নগৰ হাভেলী"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ദാദ്ര, നഗർ ഹവേലി"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "દાદરા અને નગર હવેલી"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "தாத்ரா மற்றும் நாகர் ஹவேலி"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "দাদর এবং নগর হবেলী"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ದಾದ್ರ ಮತ್ತು ನಗರ್ ಹಾವೇಲಿ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਦਾਦਰਾ ਅਤੇ ਨਗਰ ਹਵੇਲੀ"
+            }
+          ]
+        }
+      ],
+      "state_code": "DN",
+      "zone_id": null,
+      "state_code_etaal": 26,
+      "langimpl": null,
+      "email_state": null,
+      "samb_email": "dmigj04@nic.in",
+      "nic_statecor_email": "md.talnikar@nic.in",
+      "samb1_email": null,
+      "email_sio": "sakhuba@nic.in",
+      "email_dmi": null,
+      "phone_sio": null,
+      "languages": [
+        {
+          "language": 1,
+          "multi_lingual_sname": "Dadra and Nagar Haveli"
+        },
+        {
+          "language": 2,
+          "multi_lingual_sname": "दादरा और नगर हवेली"
+        },
+        {
+          "language": 3,
+          "multi_lingual_sname": "दादरा आणि नगर हवेली"
+        },
+        {
+          "language": 4,
+          "multi_lingual_sname": "দাদৰা আৰু নগৰ হাভেলী"
+        },
+        {
+          "language": 5,
+          "multi_lingual_sname": "ദാദ്ര, നഗർ ഹവേലി"
+        },
+        {
+          "language": 6,
+          "multi_lingual_sname": "દાદરા અને નગર હવેલી"
+        },
+        {
+          "language": 7,
+          "multi_lingual_sname": "தாத்ரா மற்றும் நாகர் ஹவேலி"
+        },
+        {
+          "language": 8,
+          "multi_lingual_sname": "দাদর ব নগর হবেলী"
+        },
+        {
+          "language": 9,
+          "multi_lingual_sname": "ದಾದ್ರ ಮತ್ತು ನಗರ್ ಹಾವೇಲಿ"
+        },
+        {
+          "language": 10,
+          "multi_lingual_sname": "ਦਾਦਰਾ ਅਤੇ ਨਗਰ ਹਵੇਲੀ"
+        },
+        {
+          "language": 13,
+          "multi_lingual_sname": "দাদ্রা এন নগর হভেলি"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "state_lg_code": 25,
+      "state_name": "Daman and Diu",
+      "country": "India",
+      "status": 1,
+      "districts": [
+        {
+          "id": 127,
+          "district_code": 1,
+          "district_name": "Daman",
+          "remarks": null,
+          "district_lg_code": 463,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Daman"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "दमन"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "दमण"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "দমন"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ദാമൻ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "દમણ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "தமன்"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "দমন"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ದಾಮನ್"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਦਮਨ"
+            }
+          ]
+        },
+        {
+          "id": 128,
+          "district_code": 2,
+          "district_name": "Diu",
+          "remarks": null,
+          "district_lg_code": 464,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "Diu"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "दीव"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "दीव"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "দীউ"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ദിയു"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "દીઉ"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "டையூ"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "দীব"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ದಿಯು"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਦੀਯੂ"
+            }
+          ]
+        }
+      ],
+      "state_code": "DD",
+      "zone_id": null,
+      "state_code_etaal": 25,
+      "langimpl": null,
+      "email_state": "Dio-daman@lsmgr.nic.in",
+      "samb_email": "dmigj04@nic.in",
+      "nic_statecor_email": "dddam@nic.in",
+      "samb1_email": null,
+      "email_sio": "daman@guj.nic.in",
+      "email_dmi": null,
+      "phone_sio": null,
+      "languages": [
+        {
+          "language": 1,
+          "multi_lingual_sname": "Daman and Diu"
+        },
+        {
+          "language": 2,
+          "multi_lingual_sname": "दमन और दीव"
+        },
+        {
+          "language": 3,
+          "multi_lingual_sname": "दमण आणि दीव"
+        },
+        {
+          "language": 4,
+          "multi_lingual_sname": "দমন আৰু দীউ"
+        },
+        {
+          "language": 5,
+          "multi_lingual_sname": "ദാമനും ദിയു"
+        },
+        {
+          "language": 6,
+          "multi_lingual_sname": "દમણ અને દીવ"
+        },
+        {
+          "language": 7,
+          "multi_lingual_sname": "டையூ, டையூ"
+        },
+        {
+          "language": 8,
+          "multi_lingual_sname": "দমন ব দীব"
+        },
+        {
+          "language": 9,
+          "multi_lingual_sname": "ದಾಮನ್ ಮತ್ತು ದಿಯು"
+        },
+        {
+          "language": 10,
+          "multi_lingual_sname": "ਦਮਨ ਅਤੇ ਦਿਉ"
+        },
+        {
+          "language": 13,
+          "multi_lingual_sname": "দামন এন দিয়ু"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "state_lg_code": 30,
+      "state_name": "Goa",
+      "country": "India",
+      "status": 1,
+      "districts": [
+        {
+          "id": 129,
+          "district_code": 2,
+          "district_name": "North Goa",
+          "remarks": null,
+          "district_lg_code": 551,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "North Goa"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "उत्तर गोवा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "उत्तर गोवा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "উত্তৰ গোৱা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ഉത്തര ഗോവ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "ઉત્તર ગોવા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "வட கோவா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "উত্তরী গোবা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ಉತ್ತರ ಗೋವಾ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਨੋਰਥ ਗੋਆ"
+            }
+          ]
+        },
+        {
+          "id": 130,
+          "district_code": 1,
+          "district_name": "South Goa",
+          "remarks": null,
+          "district_lg_code": 552,
+          "languages": [
+            {
+              "language": 1,
+              "multi_lingual_dname": "South Goa"
+            },
+            {
+              "language": 2,
+              "multi_lingual_dname": "दक्षिण गोवा"
+            },
+            {
+              "language": 3,
+              "multi_lingual_dname": "दक्षिण गोवा"
+            },
+            {
+              "language": 4,
+              "multi_lingual_dname": "দক্ষিণ গোৱা"
+            },
+            {
+              "language": 5,
+              "multi_lingual_dname": "ദക്ഷിണ ഗോവ"
+            },
+            {
+              "language": 6,
+              "multi_lingual_dname": "દક્ષિણ ગોવા"
+            },
+            {
+              "language": 7,
+              "multi_lingual_dname": "தெற்கு கோவா"
+            },
+            {
+              "language": 8,
+              "multi_lingual_dname": "দক্ষিণী গোবা"
+            },
+            {
+              "language": 9,
+              "multi_lingual_dname": "ದಕ್ಷಿಣ ಗೋವಾ"
+            },
+            {
+              "language": 10,
+              "multi_lingual_dname": "ਸਾਊਥ ਗੋਆ"
+            }
+          ]
+        }
+      ],
+      "state_code": "GO",
+      "zone_id": 2,
+      "state_code_etaal": 30,
+      "langimpl": "Y",
+      "email_state": "Dio-goa@lsmgr.nic.in",
+      "samb_email": "jmrao80@hotmail.com",
+      "nic_statecor_email": "nr.kulkarni@nic.in",
+      "samb1_email": null,
+      "email_sio": "sio-goa@nic.in",
+      "email_dmi": null,
+      "phone_sio": "0832-225702(O)",
+      "languages": [
+        {
+          "language": 1,
+          "multi_lingual_sname": "Goa"
+        },
+        {
+          "language": 2,
+          "multi_lingual_sname": "गोवा"
+        },
+        {
+          "language": 3,
+          "multi_lingual_sname": "गोवा"
+        },
+        {
+          "language": 4,
+          "multi_lingual_sname": "গোৱা"
+        },
+        {
+          "language": 5,
+          "multi_lingual_sname": "ഗോവ"
+        },
+        {
+          "language": 6,
+          "multi_lingual_sname": "ગોવા"
+        },
+        {
+          "language": 7,
+          "multi_lingual_sname": "கோவா"
+        },
+        {
+          "language": 8,
+          "multi_lingual_sname": "গোবা"
+        },
+        {
+          "language": 9,
+          "multi_lingual_sname": "ಗೋವಾ"
+        },
+        {
+          "language": 10,
+          "multi_lingual_sname": "ਗੋਆ"
+        },
+        {
+          "language": 13,
+          "multi_lingual_sname": "গোবা"
+        }
+      ]
+    }
+  ]
+}

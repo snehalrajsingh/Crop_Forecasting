@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "hard_checks": {
+    "required_columns_present": true,
+    "no_duplicate_market_date": true,
+    "complete_daily_calendar_for_every_market": true,
+    "date_range_matches_study_window": true,
+    "at_least_one_observed_price_per_market": true,
+    "at_least_one_observed_weather_value_per_market": true,
+    "observed_prices_positive": true,
+    "observed_rainfall_non_negative": true,
+    "observed_temperature_in_plausible_range": true,
+    "at_least_3_markets": true
+  },
+  "warnings": {
+    "markets_with_over_10pct_missing_observed_prices": {
+      "angul": 0.664,
+      "bahadajholla": 0.358,
+      "balugaon": 0.251,
+      "banki": 0.745,
+      "bargarh(barapalli)": 0.269,
+      "betnoti": 0.498,
+      "boudh": 0.535,
+      "champua": 0.887,
+      "dhenkanal": 0.72,
+      "hinjilicut": 0.213,
+      "jaleswar": 0.369,
+      "khariar": 0.288,
+      "khunthabandha": 0.646,
+      "nimapara": 0.258,
+      "sarankul": 0.355
+    },
+    "markets_with_over_10pct_missing_daily_weather": {},
+    "markets_with_fewer_neighbours_than_requested": {},
+    "outlier_flagged_rows": 105
+  },
+  "n_markets": 16,
+  "n_rows": 31632
+}

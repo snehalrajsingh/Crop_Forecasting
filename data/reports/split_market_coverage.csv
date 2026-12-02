@@ -1,0 +1,17 @@
+market,feature_rows,valid_target_rows,missing_or_invalid_targets,train_rows,validation_rows,test_rows,status
+angul,706,542,164,420,106,16,split_created
+bahadajholla,1915,1258,657,943,236,79,split_created
+balugaon,1918,1439,479,1038,260,141,split_created
+banki,166,134,32,88,22,24,split_created
+bargarh,1240,1193,47,921,231,41,split_created
+bargarh(barapalli),1383,1291,92,1004,252,35,split_created
+betnoti,290,180,110,27,7,146,split_created
+boudh,486,313,173,231,58,24,split_created
+champua,117,50,67,22,6,22,split_created
+dhenkanal,167,147,20,93,24,30,split_created
+hinjilicut,1880,1509,371,1174,294,41,split_created
+jaleswar,288,209,79,48,13,148,split_created
+khariar,1385,1072,313,837,210,25,split_created
+khunthabandha,372,261,111,188,48,25,split_created
+nimapara,377,301,76,229,58,14,split_created
+sarankul,1919,1238,681,903,226,109,split_created
