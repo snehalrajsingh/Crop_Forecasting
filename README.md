@@ -69,4 +69,4 @@ results/figures. Discussion -> ablation_summary.csv, dm_tests.csv, feature_impor
 | Snehal Raj Singh | 1–5: collect the three datasets, preprocessing, merge, validation, DATA_SOURCES.md |
 | Smera Makkar | 6–9: EDA, feature engineering, split, model training and tuning |
 | Navrang Choudhary | 10–13: evaluation, ablations, back-test, export/serving, results write-up |
-(Only a suggestion; evaluation is individual, so make sure each person can explain every stage.)
+
